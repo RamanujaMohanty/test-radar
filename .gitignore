@@ -1,0 +1,4 @@
+build/
+*.o
+results/*.out
+results/*.err
