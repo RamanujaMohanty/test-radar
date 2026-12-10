@@ -1,0 +1,1310 @@
+[ 25%] Building C object external/zorder-lib/CMakeFiles/zorder-lib.dir/zorder.c.o
+[ 50%] Linking C static library libzorder-lib.a
+[ 50%] Built target zorder-lib
+[ 75%] Building CXX object CMakeFiles/fdtd_bench.dir/src/main.cpp.o
+In file included from /pscratch/sd/r/rmohanty/test-radar/src/main.cpp:1:
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp: In member function ‘void PapiL3Monitor::start()’:
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:112:34: warning: cast between incompatible function types from ‘int (*)() noexcept’ to ‘long unsigned int (*)()’ [-Wcast-function-type]
+  112 |             if (PAPI_thread_init((unsigned long (*)(void))omp_get_thread_num) != PAPI_OK) {
+      |                                  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:226:35: missed: couldn't vectorize loop
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:226:35: missed: not vectorized: multiple nested loops.
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:224:34: missed: couldn't vectorize loop
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:231:27: missed: failed: evolution of base is not affine.
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:225:38: missed: couldn't vectorize loop
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:231:27: missed: not vectorized: no vectype for stmt: ca_64 = *_63;
+ scalar_type: float
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:222:17: note: vectorized 0 loops in function.
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:229:35: note: ***** Analysis failed with vector mode V4DI
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:229:35: note: ***** The result for vector mode V32QI would be the same
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:229:35: note: ***** Re-trying analysis with vector mode V16QI
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:229:35: note: ***** Analysis failed with vector mode V16QI
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:229:35: note: ***** Re-trying analysis with vector mode V8QI
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:229:35: note: ***** Analysis failed with vector mode V8QI
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:229:35: note: ***** Re-trying analysis with vector mode V4QI
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:229:35: note: ***** Analysis failed with vector mode V4QI
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:209:35: missed: couldn't vectorize loop
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:209:35: missed: not vectorized: multiple nested loops.
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:207:34: missed: couldn't vectorize loop
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:214:27: missed: failed: evolution of base is not affine.
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:208:38: missed: couldn't vectorize loop
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:214:27: missed: not vectorized: no vectype for stmt: _61 = *_60;
+ scalar_type: float
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:205:17: note: vectorized 0 loops in function.
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:212:35: note: ***** Analysis failed with vector mode V4DI
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:212:35: note: ***** The result for vector mode V32QI would be the same
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:212:35: note: ***** Re-trying analysis with vector mode V16QI
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:212:35: note: ***** Analysis failed with vector mode V16QI
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:212:35: note: ***** Re-trying analysis with vector mode V8QI
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:212:35: note: ***** Analysis failed with vector mode V8QI
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:212:35: note: ***** Re-trying analysis with vector mode V4QI
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:212:35: note: ***** Analysis failed with vector mode V4QI
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:254:42: missed: couldn't vectorize loop
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:254:13: missed: not vectorized: number of iterations cannot be computed.
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:256:46: missed: couldn't vectorize loop
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:256:46: missed: not vectorized: no vectype for stmt: _26 = *_25;
+ scalar_type: float
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:254:13: note: vectorized 0 loops in function.
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:254:13: missed: statement clobbers memory: _43 = __atomic_load_8 (_41, 0);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:254:13: missed: statement clobbers memory: _48 = .ATOMIC_COMPARE_EXCHANGE (_41, _3, _46, 8, 0, 0);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:254:13: note: ***** Analysis failed with vector mode V4DI
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:254:13: note: ***** The result for vector mode V32QI would be the same
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:254:13: note: ***** Re-trying analysis with vector mode V16QI
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:254:13: note: ***** Analysis failed with vector mode V16QI
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:254:13: note: ***** Re-trying analysis with vector mode V8QI
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:254:13: note: ***** Analysis failed with vector mode V8QI
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:254:13: note: ***** Re-trying analysis with vector mode V4QI
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:254:13: note: ***** Analysis failed with vector mode V4QI
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:309:29: missed: couldn't vectorize loop
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:309:29: missed: not vectorized: unsupported control flow in loop.
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:307:30: missed: couldn't vectorize loop
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:307:30: missed: not vectorized: unsupported control flow in loop.
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:308:34: missed: couldn't vectorize loop
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:308:34: missed: not vectorized: unsupported control flow in loop.
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:305:13: note: vectorized 0 loops in function.
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:309:23: note: ***** Analysis failed with vector mode V4DI
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:309:23: note: ***** The result for vector mode V32QI would be the same
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:309:23: note: ***** Re-trying analysis with vector mode V16QI
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:309:23: note: ***** Analysis failed with vector mode V16QI
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:309:23: note: ***** Re-trying analysis with vector mode V8QI
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:309:23: note: ***** Analysis failed with vector mode V8QI
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:309:23: note: ***** Re-trying analysis with vector mode V4QI
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:309:23: note: ***** Analysis failed with vector mode V4QI
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:338:35: missed: couldn't vectorize loop
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:338:35: missed: not vectorized: multiple nested loops.
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:333:34: missed: couldn't vectorize loop
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:340:27: missed: not vectorized: data ref analysis failed: _67 = *_66;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:334:38: missed: couldn't vectorize loop
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:335:35: missed: not vectorized: no vectype for stmt: _45 = *_44;
+ scalar_type: off_t
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:331:17: note: vectorized 0 loops in function.
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:338:27: note: ***** Analysis failed with vector mode V4DI
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:338:27: note: ***** The result for vector mode V32QI would be the same
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:338:27: note: ***** Re-trying analysis with vector mode V16QI
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:338:27: note: ***** Analysis failed with vector mode V16QI
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:338:27: note: ***** Re-trying analysis with vector mode V8QI
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:338:27: note: ***** Analysis failed with vector mode V8QI
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:338:27: note: ***** Re-trying analysis with vector mode V4QI
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:338:27: note: ***** Analysis failed with vector mode V4QI
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:352:35: missed: couldn't vectorize loop
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:352:35: missed: not vectorized: multiple nested loops.
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:350:34: missed: couldn't vectorize loop
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:357:27: missed: not vectorized: data ref analysis failed: ca_69 = *_68;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:351:38: missed: couldn't vectorize loop
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:352:35: missed: not vectorized: no vectype for stmt: _50 = *_49;
+ scalar_type: off_t
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:348:17: note: vectorized 0 loops in function.
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:355:27: note: ***** Analysis failed with vector mode V4DI
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:355:27: note: ***** The result for vector mode V32QI would be the same
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:355:27: note: ***** Re-trying analysis with vector mode V16QI
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:355:27: note: ***** Analysis failed with vector mode V16QI
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:355:27: note: ***** Re-trying analysis with vector mode V8QI
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:355:27: note: ***** Analysis failed with vector mode V8QI
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:355:27: note: ***** Re-trying analysis with vector mode V4QI
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:355:27: note: ***** Analysis failed with vector mode V4QI
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:380:42: missed: couldn't vectorize loop
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:380:13: missed: not vectorized: number of iterations cannot be computed.
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:382:46: missed: couldn't vectorize loop
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:382:46: missed: not vectorized: no vectype for stmt: _26 = *_25;
+ scalar_type: float
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:380:13: note: vectorized 0 loops in function.
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:380:13: missed: statement clobbers memory: _43 = __atomic_load_8 (_41, 0);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:380:13: missed: statement clobbers memory: _48 = .ATOMIC_COMPARE_EXCHANGE (_41, _3, _46, 8, 0, 0);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:380:13: note: ***** Analysis failed with vector mode V4DI
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:380:13: note: ***** The result for vector mode V32QI would be the same
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:380:13: note: ***** Re-trying analysis with vector mode V16QI
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:380:13: note: ***** Analysis failed with vector mode V16QI
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:380:13: note: ***** Re-trying analysis with vector mode V8QI
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:380:13: note: ***** Analysis failed with vector mode V8QI
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:380:13: note: ***** Re-trying analysis with vector mode V4QI
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:380:13: note: ***** Analysis failed with vector mode V4QI
+/usr/include/c++/14/bits/char_traits.h:391:25: missed: statement clobbers memory: _4 = __builtin_strlen (__s_3(D));
+/usr/include/c++/14/bits/basic_string.tcc:229:13: missed: statement clobbers memory: _14 = std::__cxx11::basic_string<char>::_M_create (this_1(D), &__dnew, 0);
+/usr/include/c++/14/bits/char_traits.h:427:49: missed: statement clobbers memory: __builtin_memcpy (_5, __s_3(D), _4);
+/usr/include/c++/14/bits/basic_string.h:651:28: missed: statement clobbers memory: std::__throw_logic_error ("basic_string: construction from null is not valid");
+/usr/include/c++/14/bits/basic_string.h:651:28: note: ***** Analysis failed with vector mode V4DI
+/usr/include/c++/14/bits/basic_string.h:651:28: note: ***** Skipping vector mode V32QI, which would repeat the analysis for V4DI
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:183:29: missed: couldn't vectorize loop
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:183:29: missed: not vectorized: unsupported control flow in loop.
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:181:30: missed: couldn't vectorize loop
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:181:30: missed: not vectorized: unsupported control flow in loop.
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:182:34: missed: couldn't vectorize loop
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:182:34: missed: not vectorized: unsupported control flow in loop.
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:179:13: note: vectorized 0 loops in function.
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:183:29: note: ***** Analysis failed with vector mode V4DI
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:183:29: note: ***** The result for vector mode V32QI would be the same
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:183:29: note: ***** Re-trying analysis with vector mode V16QI
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:183:29: note: ***** Analysis failed with vector mode V16QI
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:183:29: note: ***** Re-trying analysis with vector mode V8QI
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:183:29: note: ***** Analysis failed with vector mode V8QI
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:183:29: note: ***** Re-trying analysis with vector mode V4QI
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:183:29: note: ***** Analysis failed with vector mode V4QI
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:203:23: missed: couldn't vectorize loop
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:159:20: missed: statement clobbers memory: __builtin_GOMP_parallel (_Z15run_fdtd_aordermii._omp_fn.1, &.omp_data_o.64, 0, 0);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:159:20: note: vectorized 0 loops in function.
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:160:24: missed: statement clobbers memory: omp_set_num_threads (num_threads_66(D));
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:161:44: missed: statement clobbers memory: _70 = zoInitZOrderIndexing (N_68(D), N_68(D), N_68(D), 2);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:164:56: missed: statement clobbers memory: Ex_73 = aligned_alloc (64, _2);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:165:56: missed: statement clobbers memory: Ey_75 = aligned_alloc (64, _2);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:166:56: missed: statement clobbers memory: Ez_77 = aligned_alloc (64, _2);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:167:56: missed: statement clobbers memory: Hx_79 = aligned_alloc (64, _2);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:168:56: missed: statement clobbers memory: Hy_81 = aligned_alloc (64, _2);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:169:56: missed: statement clobbers memory: Hz_83 = aligned_alloc (64, _2);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:170:56: missed: statement clobbers memory: Ca_85 = aligned_alloc (64, _2);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:171:56: missed: statement clobbers memory: Cb_87 = aligned_alloc (64, _2);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:159:20: missed: statement clobbers memory: __builtin_GOMP_parallel (_Z15run_fdtd_aordermii._omp_fn.0, &.omp_data_o.63, 0, 0);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:200:30: missed: statement clobbers memory: t0_110 = omp_get_wtime ();
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:107:40: missed: statement clobbers memory: _197 = PAPI_library_init (117637120);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:112:33: missed: statement clobbers memory: _199 = PAPI_thread_init (omp_get_thread_num);
+/usr/include/c++/14/ostream:676:18: missed: statement clobbers memory: std::__ostream_insert<char, std::char_traits<char> > (&cerr, "[PAPI] Thread init warning.\n", 28);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:118:33: missed: statement clobbers memory: _201 = PAPI_create_eventset (&papi.event_set);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:120:29: missed: statement clobbers memory: _206 = PAPI_query_event (-2147483558);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:121:27: missed: statement clobbers memory: _208 = PAPI_add_event (_207, -2147483558);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:124:29: missed: statement clobbers memory: _209 = PAPI_query_event (-2147483640);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:125:27: missed: statement clobbers memory: _211 = PAPI_add_event (_210, -2147483640);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:129:27: missed: statement clobbers memory: _215 = PAPI_start (_214);
+/usr/include/c++/14/ostream:676:18: missed: statement clobbers memory: std::__ostream_insert<char, std::char_traits<char> > (&cerr, "[PAPI] Init failed (ret=", 24);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:109:67: missed: statement clobbers memory: _198 = std::basic_ostream<char>::operator<< (&cerr, _197);
+/usr/include/c++/14/ostream:676:18: missed: statement clobbers memory: std::__ostream_insert<char, std::char_traits<char> > (_198, "), continuing without PAPI.\n", 28);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:159:20: missed: statement clobbers memory: __builtin_GOMP_parallel (_Z15run_fdtd_aordermii._omp_fn.1, &.omp_data_o.64, 0, 0);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:159:20: missed: statement clobbers memory: __builtin_GOMP_parallel (_Z15run_fdtd_aordermii._omp_fn.2, &.omp_data_o.65, 0, 0);
+/usr/include/c++/14/cmath:220:26: missed: statement clobbers memory: _186 = __builtin_expf (_31);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:141:22: missed: statement clobbers memory: _218 = PAPI_stop (_217, &papi.values);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:146:30: missed: statement clobbers memory: PAPI_cleanup_eventset (_224);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:147:30: missed: statement clobbers memory: PAPI_destroy_eventset (&papi.event_set);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:250:30: missed: statement clobbers memory: t1_116 = omp_get_wtime ();
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:159:20: missed: statement clobbers memory: __builtin_GOMP_parallel (_Z15run_fdtd_aordermii._omp_fn.3, &.omp_data_o.67, 0, 0);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:262:9: missed: statement clobbers memory: free (Ex_73);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:262:19: missed: statement clobbers memory: free (Ey_75);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:262:29: missed: statement clobbers memory: free (Ez_77);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:263:9: missed: statement clobbers memory: free (Hx_79);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:263:19: missed: statement clobbers memory: free (Hy_81);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:263:29: missed: statement clobbers memory: free (Hz_83);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:264:9: missed: statement clobbers memory: free (Ca_85);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:264:19: missed: statement clobbers memory: free (Cb_87);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:84:9: missed: statement clobbers memory: free (_226);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:85:9: missed: statement clobbers memory: free (_227);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:86:9: missed: statement clobbers memory: free (_228);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:87:9: missed: statement clobbers memory: free (_229);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:88:9: missed: statement clobbers memory: free (_230);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:89:9: missed: statement clobbers memory: free (_70);
+/usr/include/c++/14/bits/char_traits.h:427:49: missed: statement clobbers memory: __builtin_memcpy (_231, "aorder", 6);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:110: missed: statement clobbers memory: _283 = sqrt (energy_123);
+/usr/include/c++/14/ostream:676:18: missed: statement clobbers memory: std::__ostream_insert<char, std::char_traits<char> > (&cerr, "ERROR: Allocation failed for N=", 31);
+/usr/include/c++/14/ostream:179:25: missed: statement clobbers memory: _140 = std::basic_ostream<char>::_M_insert<long unsigned int> (&cerr, N_68(D));
+/usr/include/c++/14/ostream:676:18: missed: statement clobbers memory: std::__ostream_insert<char, std::char_traits<char> > (_140, "\n", 1);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:175:18: missed: statement clobbers memory: exit (1);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:194:27: note: ***** Analysis succeeded with vector mode V4DI
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:194:27: note: SLPing BB part
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:179:13: note: Costing subgraph: 
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:179:13: note: node 0x560b5dbf7518 (max_nunits=4, refcnt=1) vector(4) long unsigned int
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:179:13: note: op template: .omp_data_o.63.zo = _70;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:179:13: note: 	stmt 0 .omp_data_o.63.zo = _70;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:179:13: note: 	stmt 1 .omp_data_o.63.Ex = Ex_73;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:179:13: note: 	stmt 2 .omp_data_o.63.Ey = Ey_75;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:179:13: note: 	stmt 3 .omp_data_o.63.Ez = Ez_77;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:179:13: note: 	stmt 4 .omp_data_o.63.Hx = Hx_79;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:179:13: note: 	stmt 5 .omp_data_o.63.Hy = Hy_81;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:179:13: note: 	stmt 6 .omp_data_o.63.Hz = Hz_83;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:179:13: note: 	stmt 7 .omp_data_o.63.Ca = Ca_85;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:179:13: note: 	children 0x560b5dbf7618
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:179:13: note: node (external) 0x560b5dbf7618 (max_nunits=1, refcnt=1) vector(4) long unsigned int
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:179:13: note: 	{ _70, Ex_73, Ey_75, Ez_77, Hx_79, Hy_81, Hz_83, Ca_85 }
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:179:13: note: Cost model analysis: 
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:179:13: note: Cost model analysis for part in loop 0:
+  Vector cost: 120
+  Scalar cost: 128
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:197:19: note: Costing subgraph: 
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:197:19: note: node 0x560b5dbf7718 (max_nunits=2, refcnt=1) vector(2) unsigned char
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:197:19: note: op template: papi.active = 0;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:197:19: note: 	stmt 0 papi.active = 0;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:197:19: note: 	stmt 1 papi.has_tca = 0;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:197:19: note: 	children 0x560b5dbf7798
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:197:19: note: node (constant) 0x560b5dbf7798 (max_nunits=1, refcnt=1) vector(2) unsigned char
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:197:19: note: 	{ 0, 0 }
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:197:19: note: Cost model analysis: 
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:197:19: note: Cost model analysis for part in loop 0:
+  Vector cost: 28
+  Scalar cost: 32
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:197:19: note: Costing subgraph: 
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:197:19: note: node 0x560b5dbf7818 (max_nunits=2, refcnt=1) vector(2) long long int
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:197:19: note: op template: papi.values[0] = 0;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:197:19: note: 	stmt 0 papi.values[0] = 0;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:197:19: note: 	stmt 1 papi.values[1] = 0;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:197:19: note: 	children 0x560b5dbf7898
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:197:19: note: node (constant) 0x560b5dbf7898 (max_nunits=1, refcnt=1) vector(2) long long int
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:197:19: note: 	{ 0, 0 }
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:197:19: note: Cost model analysis: 
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:197:19: note: Cost model analysis for part in loop 0:
+  Vector cost: 28
+  Scalar cost: 32
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:205:17: note: Costing subgraph: 
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:205:17: note: node 0x560b5dbf7998 (max_nunits=4, refcnt=1) vector(4) long unsigned int
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:205:17: note: op template: .omp_data_o.64.zo = _70;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:205:17: note: 	stmt 0 .omp_data_o.64.zo = _70;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:205:17: note: 	stmt 1 .omp_data_o.64.Ex = Ex_73;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:205:17: note: 	stmt 2 .omp_data_o.64.Ey = Ey_75;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:205:17: note: 	stmt 3 .omp_data_o.64.Ez = Ez_77;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:205:17: note: 	children 0x560b5dbf7a98
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:205:17: note: node (external) 0x560b5dbf7a98 (max_nunits=1, refcnt=1) vector(4) long unsigned int
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:205:17: note: 	{ _70, Ex_73, Ey_75, Ez_77 }
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:205:17: note: Cost model analysis: 
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:205:17: note: Cost model analysis for part in loop 2:
+  Vector cost: 60
+  Scalar cost: 64
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:205:17: note: Costing subgraph: 
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:205:17: note: node 0x560b5dbf7b98 (max_nunits=2, refcnt=1) vector(2) long unsigned int
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:205:17: note: op template: .omp_data_o.64.Hx = Hx_79;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:205:17: note: 	stmt 0 .omp_data_o.64.Hx = Hx_79;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:205:17: note: 	stmt 1 .omp_data_o.64.Hy = Hy_81;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:205:17: note: 	children 0x560b5dbf7d18
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:205:17: note: node (external) 0x560b5dbf7d18 (max_nunits=1, refcnt=1) vector(2) long unsigned int
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:205:17: note: 	{ Hx_79, Hy_81 }
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:205:17: note: Cost model analysis: 
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:205:17: note: Cost model analysis for part in loop 2:
+  Vector cost: 32
+  Scalar cost: 32
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:222:17: note: Costing subgraph: 
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:222:17: note: node 0x560b5dbf7d98 (max_nunits=4, refcnt=1) vector(4) long unsigned int
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:222:17: note: op template: .omp_data_o.65.zo = _70;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:222:17: note: 	stmt 0 .omp_data_o.65.zo = _70;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:222:17: note: 	stmt 1 .omp_data_o.65.Ex = Ex_73;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:222:17: note: 	stmt 2 .omp_data_o.65.Ey = Ey_75;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:222:17: note: 	stmt 3 .omp_data_o.65.Ez = Ez_77;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:222:17: note: 	stmt 4 .omp_data_o.65.Hx = Hx_79;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:222:17: note: 	stmt 5 .omp_data_o.65.Hy = Hy_81;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:222:17: note: 	stmt 6 .omp_data_o.65.Hz = Hz_83;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:222:17: note: 	stmt 7 .omp_data_o.65.Ca = Ca_85;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:222:17: note: 	children 0x560b5dbf7e18
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:222:17: note: node (external) 0x560b5dbf7e18 (max_nunits=1, refcnt=1) vector(4) long unsigned int
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:222:17: note: 	{ _70, Ex_73, Ey_75, Ez_77, Hx_79, Hy_81, Hz_83, Ca_85 }
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:222:17: note: Cost model analysis: 
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:222:17: note: Cost model analysis for part in loop 2:
+  Vector cost: 120
+  Scalar cost: 128
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:254:13: note: Costing subgraph: 
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:254:13: note: node 0x560b5dbf7f18 (max_nunits=2, refcnt=1) vector(2) long unsigned int
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:254:13: note: op template: .omp_data_o.67.Ex = Ex_73;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:254:13: note: 	stmt 0 .omp_data_o.67.Ex = Ex_73;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:254:13: note: 	stmt 1 .omp_data_o.67.Ey = Ey_75;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:254:13: note: 	children 0x560b5dbf8098
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:254:13: note: node (external) 0x560b5dbf8098 (max_nunits=1, refcnt=1) vector(2) long unsigned int
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:254:13: note: 	{ Ex_73, Ey_75 }
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:254:13: note: Cost model analysis: 
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:254:13: note: Cost model analysis for part in loop 0:
+  Vector cost: 32
+  Scalar cost: 32
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: Costing subgraph: 
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: node 0x560b5dbf8018 (max_nunits=2, refcnt=1) vector(2) int
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: op template: _139(D)->steps = steps_112(D);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: 	stmt 0 _139(D)->steps = steps_112(D);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: 	stmt 1 _139(D)->threads = num_threads_66(D);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: 	children 0x560b5dbf8118
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: node (external) 0x560b5dbf8118 (max_nunits=1, refcnt=1) vector(2) int
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: 	{ steps_112(D), num_threads_66(D) }
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: Cost model analysis: 
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: Cost model analysis for part in loop 0:
+  Vector cost: 32
+  Scalar cost: 32
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: Costing subgraph: 
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: node 0x560b5dbf8198 (max_nunits=2, refcnt=1) vector(2) double
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: op template: _139(D)->wall_sec = elapsed_133;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: 	stmt 0 _139(D)->wall_sec = elapsed_133;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: 	stmt 1 _139(D)->gflops = iftmp.50_62;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: 	children 0x560b5dbf8298
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: node (external) 0x560b5dbf8298 (max_nunits=1, refcnt=1) vector(2) double
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: 	{ elapsed_133, iftmp.50_62 }
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: Cost model analysis: 
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: Cost model analysis for part in loop 0:
+  Vector cost: 20
+  Scalar cost: 32
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: Costing subgraph: 
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: node 0x560b5dbf8318 (max_nunits=2, refcnt=1) vector(2) long long int
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: op template: _139(D)->l3_tca = l3_tca_298;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: 	stmt 0 _139(D)->l3_tca = l3_tca_298;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: 	stmt 1 _139(D)->l3_tcm = l3_tcm_300;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: 	children 0x560b5dbf8398
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: node 0x560b5dbf8398 (max_nunits=2, refcnt=1) vector(2) long long int
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: op template: l3_tca_298 = PHI <-1(62), l3_tca_297(35)>
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: 	stmt 0 l3_tca_298 = PHI <-1(62), l3_tca_297(35)>
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: 	stmt 1 l3_tcm_300 = PHI <-1(62), l3_tcm_299(35)>
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: 	children 0x560b5dbf8418 0x560b5dbf8698
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: node (constant) 0x560b5dbf8418 (max_nunits=1, refcnt=1) vector(2) long long int
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: 	{ -1, -1 }
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: node (external) 0x560b5dbf8698 (max_nunits=1, refcnt=1) vector(2) long long int
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: 	{ l3_tca_297, l3_tcm_299 }
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: Cost model analysis: 
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: Cost model analysis for part in loop 0:
+  Vector cost: 56
+  Scalar cost: 40
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: missed: not vectorized: vectorization is not profitable.
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: Costing subgraph: 
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: node 0x560b5dbf8598 (max_nunits=2, refcnt=1) vector(2) double
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: op template: _139(D)->energy_checksum = _240;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: 	stmt 0 _139(D)->energy_checksum = _240;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: 	stmt 1 _139(D)->rcs_proxy = rcs_acc_252;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: 	children 0x560b5dbf8718
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: node (external) 0x560b5dbf8718 (max_nunits=1, refcnt=1) vector(2) double
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: 	{ _240, rcs_acc_252 }
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: Cost model analysis: 
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: Cost model analysis for part in loop 0:
+  Vector cost: 20
+  Scalar cost: 32
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:194:27: note: Costing subgraph: 
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:194:27: note: node 0x560b5dbf8f98 (max_nunits=2, refcnt=1) vector(2) long unsigned int
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:194:27: note: op template: _19 = (long unsigned int) _18;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:194:27: note: 	stmt 0 _19 = (long unsigned int) _18;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:194:27: note: 	stmt 1 _24 = (long unsigned int) _23;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:194:27: note: 	children 0x560b5dbf9098
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:194:27: note: node (external) 0x560b5dbf9098 (max_nunits=1, refcnt=1) vector(2) long int
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:194:27: note: 	{ _18, _23 }
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:194:27: note: Cost model analysis: 
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:194:27: note: Cost model analysis for part in loop 0:
+  Vector cost: 32
+  Scalar cost: 12
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:194:27: missed: not vectorized: vectorization is not profitable.
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:194:27: note: Basic block will be vectorized using SLP
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:179:13: optimized: basic block part vectorized using 32 byte vectors
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:179:13: note: Vectorizing SLP tree:
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:179:13: note: node 0x560b5dbf7518 (max_nunits=4, refcnt=1) vector(4) long unsigned int
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:179:13: note: op template: .omp_data_o.63.zo = _70;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:179:13: note: 	stmt 0 .omp_data_o.63.zo = _70;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:179:13: note: 	stmt 1 .omp_data_o.63.Ex = Ex_73;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:179:13: note: 	stmt 2 .omp_data_o.63.Ey = Ey_75;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:179:13: note: 	stmt 3 .omp_data_o.63.Ez = Ez_77;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:179:13: note: 	stmt 4 .omp_data_o.63.Hx = Hx_79;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:179:13: note: 	stmt 5 .omp_data_o.63.Hy = Hy_81;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:179:13: note: 	stmt 6 .omp_data_o.63.Hz = Hz_83;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:179:13: note: 	stmt 7 .omp_data_o.63.Ca = Ca_85;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:179:13: note: 	children 0x560b5dbf7618
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:179:13: note: node (external) 0x560b5dbf7618 (max_nunits=1, refcnt=1) vector(4) long unsigned int
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:179:13: note: 	{ _70, Ex_73, Ey_75, Ez_77, Hx_79, Hy_81, Hz_83, Ca_85 }
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:179:13: note: ------>vectorizing SLP node starting from: .omp_data_o.63.zo = _70;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:179:13: note: vect_is_simple_use: operand aligned_alloc (64, _2), type of def: internal
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:179:13: note: vect_is_simple_use: operand aligned_alloc (64, _2), type of def: internal
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:179:13: note: vect_is_simple_use: operand aligned_alloc (64, _2), type of def: internal
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:179:13: note: vect_is_simple_use: operand aligned_alloc (64, _2), type of def: internal
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:179:13: note: vect_is_simple_use: operand aligned_alloc (64, _2), type of def: internal
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:179:13: note: vect_is_simple_use: operand aligned_alloc (64, _2), type of def: internal
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:179:13: note: vect_is_simple_use: operand aligned_alloc (64, _2), type of def: internal
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:179:13: note: conflicting alias set types.
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:179:13: note: transform store. ncopies = 1
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:179:13: note: create vector_type-pointer variable to type: vector(4) long unsigned int  vectorizing a pointer ref: .omp_data_o.63.zo
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:179:13: note: created &.omp_data_o.63.zo
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:179:13: note: add new stmt: MEM <vector(4) long unsigned int> [(void *)&.omp_data_o.63 + 8B] = _205;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:179:13: note: add new stmt: MEM <vector(4) long unsigned int> [(void *)&.omp_data_o.63 + 40B] = _288;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:179:13: note: vectorizing stmts using SLP.
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:197:19: optimized: basic block part vectorized using 2 byte vectors
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:197:19: note: Vectorizing SLP tree:
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:197:19: note: node 0x560b5dbf7718 (max_nunits=2, refcnt=1) vector(2) unsigned char
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:197:19: note: op template: papi.active = 0;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:197:19: note: 	stmt 0 papi.active = 0;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:197:19: note: 	stmt 1 papi.has_tca = 0;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:197:19: note: 	children 0x560b5dbf7798
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:197:19: note: node (constant) 0x560b5dbf7798 (max_nunits=1, refcnt=1) vector(2) unsigned char
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:197:19: note: 	{ 0, 0 }
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:197:19: note: ------>vectorizing SLP node starting from: papi.active = 0;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:197:19: note: vect_is_simple_use: operand 0, type of def: constant
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:197:19: note: transform store. ncopies = 1
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:197:19: note: create vector_type-pointer variable to type: vector(2) unsigned char  vectorizing a pointer ref: papi.active
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:197:19: note: created &papi
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:197:19: note: add new stmt: MEM <vector(2) unsigned char> [(bool *)&papi] = { 0, 0 };
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:197:19: note: vectorizing stmts using SLP.
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:197:19: optimized: basic block part vectorized using 16 byte vectors
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:197:19: note: Vectorizing SLP tree:
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:197:19: note: node 0x560b5dbf7818 (max_nunits=2, refcnt=1) vector(2) long long int
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:197:19: note: op template: papi.values[0] = 0;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:197:19: note: 	stmt 0 papi.values[0] = 0;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:197:19: note: 	stmt 1 papi.values[1] = 0;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:197:19: note: 	children 0x560b5dbf7898
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:197:19: note: node (constant) 0x560b5dbf7898 (max_nunits=1, refcnt=1) vector(2) long long int
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:197:19: note: 	{ 0, 0 }
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:197:19: note: ------>vectorizing SLP node starting from: papi.values[0] = 0;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:197:19: note: vect_is_simple_use: operand 0, type of def: constant
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:197:19: note: transform store. ncopies = 1
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:197:19: note: create vector_type-pointer variable to type: vector(2) long long int  vectorizing a pointer ref: papi.values[0]
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:197:19: note: created &papi.values[0]
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:197:19: note: add new stmt: MEM <vector(2) long long int> [(long long int *)&papi + 8B] = { 0, 0 };
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:197:19: note: vectorizing stmts using SLP.
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:205:17: optimized: basic block part vectorized using 32 byte vectors
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:205:17: note: Vectorizing SLP tree:
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:205:17: note: node 0x560b5dbf7998 (max_nunits=4, refcnt=1) vector(4) long unsigned int
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:205:17: note: op template: .omp_data_o.64.zo = _70;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:205:17: note: 	stmt 0 .omp_data_o.64.zo = _70;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:205:17: note: 	stmt 1 .omp_data_o.64.Ex = Ex_73;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:205:17: note: 	stmt 2 .omp_data_o.64.Ey = Ey_75;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:205:17: note: 	stmt 3 .omp_data_o.64.Ez = Ez_77;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:205:17: note: 	children 0x560b5dbf7a98
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:205:17: note: node (external) 0x560b5dbf7a98 (max_nunits=1, refcnt=1) vector(4) long unsigned int
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:205:17: note: 	{ _70, Ex_73, Ey_75, Ez_77 }
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:205:17: note: ------>vectorizing SLP node starting from: .omp_data_o.64.zo = _70;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:205:17: note: vect_is_simple_use: operand aligned_alloc (64, _2), type of def: internal
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:205:17: note: vect_is_simple_use: operand aligned_alloc (64, _2), type of def: internal
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:205:17: note: vect_is_simple_use: operand aligned_alloc (64, _2), type of def: internal
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:205:17: note: conflicting alias set types.
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:205:17: note: transform store. ncopies = 1
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:205:17: note: create vector_type-pointer variable to type: vector(4) long unsigned int  vectorizing a pointer ref: .omp_data_o.64.zo
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:205:17: note: created &.omp_data_o.64.zo
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:205:17: note: add new stmt: MEM <vector(4) long unsigned int> [(void *)&.omp_data_o.64 + 8B] = _225;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:205:17: note: vectorizing stmts using SLP.
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:205:17: optimized: basic block part vectorized using 16 byte vectors
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:205:17: note: Vectorizing SLP tree:
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:205:17: note: node 0x560b5dbf7b98 (max_nunits=2, refcnt=1) vector(2) long unsigned int
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:205:17: note: op template: .omp_data_o.64.Hx = Hx_79;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:205:17: note: 	stmt 0 .omp_data_o.64.Hx = Hx_79;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:205:17: note: 	stmt 1 .omp_data_o.64.Hy = Hy_81;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:205:17: note: 	children 0x560b5dbf7d18
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:205:17: note: node (external) 0x560b5dbf7d18 (max_nunits=1, refcnt=1) vector(2) long unsigned int
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:205:17: note: 	{ Hx_79, Hy_81 }
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:205:17: note: ------>vectorizing SLP node starting from: .omp_data_o.64.Hx = Hx_79;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:205:17: note: vect_is_simple_use: operand aligned_alloc (64, _2), type of def: internal
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:205:17: note: transform store. ncopies = 1
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:205:17: note: create vector_type-pointer variable to type: vector(2) long unsigned int  vectorizing a pointer ref: .omp_data_o.64.Hx
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:205:17: note: created &.omp_data_o.64.Hx
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:205:17: note: add new stmt: MEM <vector(2) long unsigned int> [(float * *)&.omp_data_o.64 + 40B] = _156;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:205:17: note: vectorizing stmts using SLP.
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:222:17: optimized: basic block part vectorized using 32 byte vectors
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:222:17: note: Vectorizing SLP tree:
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:222:17: note: node 0x560b5dbf7d98 (max_nunits=4, refcnt=1) vector(4) long unsigned int
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:222:17: note: op template: .omp_data_o.65.zo = _70;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:222:17: note: 	stmt 0 .omp_data_o.65.zo = _70;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:222:17: note: 	stmt 1 .omp_data_o.65.Ex = Ex_73;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:222:17: note: 	stmt 2 .omp_data_o.65.Ey = Ey_75;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:222:17: note: 	stmt 3 .omp_data_o.65.Ez = Ez_77;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:222:17: note: 	stmt 4 .omp_data_o.65.Hx = Hx_79;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:222:17: note: 	stmt 5 .omp_data_o.65.Hy = Hy_81;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:222:17: note: 	stmt 6 .omp_data_o.65.Hz = Hz_83;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:222:17: note: 	stmt 7 .omp_data_o.65.Ca = Ca_85;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:222:17: note: 	children 0x560b5dbf7e18
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:222:17: note: node (external) 0x560b5dbf7e18 (max_nunits=1, refcnt=1) vector(4) long unsigned int
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:222:17: note: 	{ _70, Ex_73, Ey_75, Ez_77, Hx_79, Hy_81, Hz_83, Ca_85 }
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:222:17: note: ------>vectorizing SLP node starting from: .omp_data_o.65.zo = _70;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:222:17: note: vect_is_simple_use: operand aligned_alloc (64, _2), type of def: internal
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:222:17: note: vect_is_simple_use: operand aligned_alloc (64, _2), type of def: internal
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:222:17: note: vect_is_simple_use: operand aligned_alloc (64, _2), type of def: internal
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:222:17: note: vect_is_simple_use: operand aligned_alloc (64, _2), type of def: internal
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:222:17: note: vect_is_simple_use: operand aligned_alloc (64, _2), type of def: internal
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:222:17: note: vect_is_simple_use: operand aligned_alloc (64, _2), type of def: internal
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:222:17: note: vect_is_simple_use: operand aligned_alloc (64, _2), type of def: internal
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:222:17: note: conflicting alias set types.
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:222:17: note: transform store. ncopies = 1
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:222:17: note: create vector_type-pointer variable to type: vector(4) long unsigned int  vectorizing a pointer ref: .omp_data_o.65.zo
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:222:17: note: created &.omp_data_o.65.zo
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:222:17: note: add new stmt: MEM <vector(4) long unsigned int> [(void *)&.omp_data_o.65 + 8B] = _113;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:222:17: note: add new stmt: MEM <vector(4) long unsigned int> [(void *)&.omp_data_o.65 + 40B] = _51;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:222:17: note: vectorizing stmts using SLP.
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:254:13: optimized: basic block part vectorized using 16 byte vectors
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:254:13: note: Vectorizing SLP tree:
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:254:13: note: node 0x560b5dbf7f18 (max_nunits=2, refcnt=1) vector(2) long unsigned int
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:254:13: note: op template: .omp_data_o.67.Ex = Ex_73;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:254:13: note: 	stmt 0 .omp_data_o.67.Ex = Ex_73;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:254:13: note: 	stmt 1 .omp_data_o.67.Ey = Ey_75;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:254:13: note: 	children 0x560b5dbf8098
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:254:13: note: node (external) 0x560b5dbf8098 (max_nunits=1, refcnt=1) vector(2) long unsigned int
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:254:13: note: 	{ Ex_73, Ey_75 }
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:254:13: note: ------>vectorizing SLP node starting from: .omp_data_o.67.Ex = Ex_73;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:254:13: note: vect_is_simple_use: operand aligned_alloc (64, _2), type of def: internal
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:254:13: note: transform store. ncopies = 1
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:254:13: note: create vector_type-pointer variable to type: vector(2) long unsigned int  vectorizing a pointer ref: .omp_data_o.67.Ex
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:254:13: note: created &.omp_data_o.67.Ex
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:254:13: note: add new stmt: MEM <vector(2) long unsigned int> [(float * *)&.omp_data_o.67 + 8B] = _184;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:254:13: note: vectorizing stmts using SLP.
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: optimized: basic block part vectorized using 8 byte vectors
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: Vectorizing SLP tree:
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: node 0x560b5dbf8018 (max_nunits=2, refcnt=1) vector(2) int
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: op template: _139(D)->steps = steps_112(D);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: 	stmt 0 _139(D)->steps = steps_112(D);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: 	stmt 1 _139(D)->threads = num_threads_66(D);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: 	children 0x560b5dbf8118
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: node (external) 0x560b5dbf8118 (max_nunits=1, refcnt=1) vector(2) int
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: 	{ steps_112(D), num_threads_66(D) }
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: ------>vectorizing SLP node starting from: _139(D)->steps = steps_112(D);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: vect_is_simple_use: operand num_threads_66(D), type of def: external
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: transform store. ncopies = 1
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: create vector_type-pointer variable to type: vector(2) int  vectorizing a pointer ref: _139(D)->steps
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: created vectp.477_309
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: add new stmt: MEM <vector(2) int> [(int *)vectp.477_309] = _308;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: vectorizing stmts using SLP.
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: optimized: basic block part vectorized using 16 byte vectors
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: Vectorizing SLP tree:
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: node 0x560b5dbf8198 (max_nunits=2, refcnt=1) vector(2) double
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: op template: _139(D)->wall_sec = elapsed_133;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: 	stmt 0 _139(D)->wall_sec = elapsed_133;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: 	stmt 1 _139(D)->gflops = iftmp.50_62;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: 	children 0x560b5dbf8298
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: node (external) 0x560b5dbf8298 (max_nunits=1, refcnt=1) vector(2) double
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: 	{ elapsed_133, iftmp.50_62 }
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: ------>vectorizing SLP node starting from: _139(D)->wall_sec = elapsed_133;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: vect_is_simple_use: operand iftmp.50_62 = PHI <iftmp.50_137(37), 0.0(66)>, type of def: internal
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: transform store. ncopies = 1
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: create vector_type-pointer variable to type: vector(2) double  vectorizing a pointer ref: _139(D)->wall_sec
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: created vectp.479_312
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: add new stmt: MEM <vector(2) double> [(double *)vectp.479_312] = _311;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: vectorizing stmts using SLP.
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: optimized: basic block part vectorized using 16 byte vectors
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: Vectorizing SLP tree:
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: node 0x560b5dbf8598 (max_nunits=2, refcnt=1) vector(2) double
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: op template: _139(D)->energy_checksum = _240;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: 	stmt 0 _139(D)->energy_checksum = _240;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: 	stmt 1 _139(D)->rcs_proxy = rcs_acc_252;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: 	children 0x560b5dbf8718
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: node (external) 0x560b5dbf8718 (max_nunits=1, refcnt=1) vector(2) double
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: 	{ _240, rcs_acc_252 }
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: ------>vectorizing SLP node starting from: _139(D)->energy_checksum = _240;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: vect_is_simple_use: operand rcs_acc_252 = PHI <rcs_acc_247(61), 0.0(50)>, type of def: internal
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: transform store. ncopies = 1
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: create vector_type-pointer variable to type: vector(2) double  vectorizing a pointer ref: _139(D)->energy_checksum
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: created vectp.481_315
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: add new stmt: MEM <vector(2) double> [(double *)vectp.481_315] = _314;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:275:12: note: vectorizing stmts using SLP.
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:194:27: note: ***** The result for vector mode V32QI would be the same
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:329:23: missed: couldn't vectorize loop
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:285:20: missed: statement clobbers memory: __builtin_GOMP_parallel (_Z15run_fdtd_zordermii._omp_fn.1, &.omp_data_o.116, 0, 0);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:285:20: note: vectorized 0 loops in function.
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:286:24: missed: statement clobbers memory: omp_set_num_threads (num_threads_69(D));
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:287:44: missed: statement clobbers memory: _73 = zoInitZOrderIndexing (N_71(D), N_71(D), N_71(D), 1);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:290:56: missed: statement clobbers memory: Ex_76 = aligned_alloc (64, _1);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:291:56: missed: statement clobbers memory: Ey_78 = aligned_alloc (64, _1);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:292:56: missed: statement clobbers memory: Ez_80 = aligned_alloc (64, _1);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:293:56: missed: statement clobbers memory: Hx_82 = aligned_alloc (64, _1);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:294:56: missed: statement clobbers memory: Hy_84 = aligned_alloc (64, _1);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:295:56: missed: statement clobbers memory: Hz_86 = aligned_alloc (64, _1);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:296:56: missed: statement clobbers memory: Ca_88 = aligned_alloc (64, _1);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:297:56: missed: statement clobbers memory: Cb_90 = aligned_alloc (64, _1);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:285:20: missed: statement clobbers memory: __builtin_GOMP_parallel (_Z15run_fdtd_zordermii._omp_fn.0, &.omp_data_o.115, 0, 0);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:326:30: missed: statement clobbers memory: t0_115 = omp_get_wtime ();
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:107:40: missed: statement clobbers memory: _202 = PAPI_library_init (117637120);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:112:33: missed: statement clobbers memory: _204 = PAPI_thread_init (omp_get_thread_num);
+/usr/include/c++/14/ostream:676:18: missed: statement clobbers memory: std::__ostream_insert<char, std::char_traits<char> > (&cerr, "[PAPI] Thread init warning.\n", 28);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:118:33: missed: statement clobbers memory: _206 = PAPI_create_eventset (&papi.event_set);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:120:29: missed: statement clobbers memory: _211 = PAPI_query_event (-2147483558);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:121:27: missed: statement clobbers memory: _213 = PAPI_add_event (_212, -2147483558);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:124:29: missed: statement clobbers memory: _214 = PAPI_query_event (-2147483640);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:125:27: missed: statement clobbers memory: _216 = PAPI_add_event (_215, -2147483640);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:129:27: missed: statement clobbers memory: _220 = PAPI_start (_219);
+/usr/include/c++/14/ostream:676:18: missed: statement clobbers memory: std::__ostream_insert<char, std::char_traits<char> > (&cerr, "[PAPI] Init failed (ret=", 24);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:109:67: missed: statement clobbers memory: _203 = std::basic_ostream<char>::operator<< (&cerr, _202);
+/usr/include/c++/14/ostream:676:18: missed: statement clobbers memory: std::__ostream_insert<char, std::char_traits<char> > (_203, "), continuing without PAPI.\n", 28);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:285:20: missed: statement clobbers memory: __builtin_GOMP_parallel (_Z15run_fdtd_zordermii._omp_fn.1, &.omp_data_o.116, 0, 0);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:285:20: missed: statement clobbers memory: __builtin_GOMP_parallel (_Z15run_fdtd_zordermii._omp_fn.2, &.omp_data_o.117, 0, 0);
+/usr/include/c++/14/cmath:220:26: missed: statement clobbers memory: _191 = __builtin_expf (_32);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:141:22: missed: statement clobbers memory: _223 = PAPI_stop (_222, &papi.values);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:146:30: missed: statement clobbers memory: PAPI_cleanup_eventset (_229);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:147:30: missed: statement clobbers memory: PAPI_destroy_eventset (&papi.event_set);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:376:30: missed: statement clobbers memory: t1_121 = omp_get_wtime ();
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:285:20: missed: statement clobbers memory: __builtin_GOMP_parallel (_Z15run_fdtd_zordermii._omp_fn.3, &.omp_data_o.119, 0, 0);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:388:9: missed: statement clobbers memory: free (Ex_76);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:388:19: missed: statement clobbers memory: free (Ey_78);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:388:29: missed: statement clobbers memory: free (Ez_80);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:389:9: missed: statement clobbers memory: free (Hx_82);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:389:19: missed: statement clobbers memory: free (Hy_84);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:389:29: missed: statement clobbers memory: free (Hz_86);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:390:9: missed: statement clobbers memory: free (Ca_88);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:390:19: missed: statement clobbers memory: free (Cb_90);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:84:9: missed: statement clobbers memory: free (_231);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:85:9: missed: statement clobbers memory: free (_232);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:86:9: missed: statement clobbers memory: free (_233);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:87:9: missed: statement clobbers memory: free (_234);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:88:9: missed: statement clobbers memory: free (_235);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:89:9: missed: statement clobbers memory: free (_73);
+/usr/include/c++/14/bits/char_traits.h:427:49: missed: statement clobbers memory: __builtin_memcpy (_236, "zorder", 6);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:110: missed: statement clobbers memory: _288 = sqrt (energy_128);
+/usr/include/c++/14/ostream:676:18: missed: statement clobbers memory: std::__ostream_insert<char, std::char_traits<char> > (&cerr, "ERROR: Allocation failed for Z-order N=", 39);
+/usr/include/c++/14/ostream:179:25: missed: statement clobbers memory: _145 = std::basic_ostream<char>::_M_insert<long unsigned int> (&cerr, N_71(D));
+/usr/include/c++/14/ostream:676:18: missed: statement clobbers memory: std::__ostream_insert<char, std::char_traits<char> > (_145, "\n", 1);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:301:18: missed: statement clobbers memory: exit (1);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: ***** Analysis succeeded with vector mode V4DI
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: SLPing BB part
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:305:13: note: Costing subgraph: 
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:305:13: note: node 0x560b5dc4c378 (max_nunits=4, refcnt=1) vector(4) long unsigned int
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:305:13: note: op template: .omp_data_o.115.zo = _73;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:305:13: note: 	stmt 0 .omp_data_o.115.zo = _73;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:305:13: note: 	stmt 1 .omp_data_o.115.Ex = Ex_76;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:305:13: note: 	stmt 2 .omp_data_o.115.Ey = Ey_78;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:305:13: note: 	stmt 3 .omp_data_o.115.Ez = Ez_80;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:305:13: note: 	stmt 4 .omp_data_o.115.Hx = Hx_82;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:305:13: note: 	stmt 5 .omp_data_o.115.Hy = Hy_84;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:305:13: note: 	stmt 6 .omp_data_o.115.Hz = Hz_86;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:305:13: note: 	stmt 7 .omp_data_o.115.Ca = Ca_88;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:305:13: note: 	children 0x560b5dc4c478
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:305:13: note: node (external) 0x560b5dc4c478 (max_nunits=1, refcnt=1) vector(4) long unsigned int
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:305:13: note: 	{ _73, Ex_76, Ey_78, Ez_80, Hx_82, Hy_84, Hz_86, Ca_88 }
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:305:13: note: Cost model analysis: 
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:305:13: note: Cost model analysis for part in loop 0:
+  Vector cost: 120
+  Scalar cost: 128
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:323:19: note: Costing subgraph: 
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:323:19: note: node 0x560b5dc4c578 (max_nunits=2, refcnt=1) vector(2) unsigned char
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:323:19: note: op template: papi.active = 0;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:323:19: note: 	stmt 0 papi.active = 0;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:323:19: note: 	stmt 1 papi.has_tca = 0;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:323:19: note: 	children 0x560b5dc4c5f8
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:323:19: note: node (constant) 0x560b5dc4c5f8 (max_nunits=1, refcnt=1) vector(2) unsigned char
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:323:19: note: 	{ 0, 0 }
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:323:19: note: Cost model analysis: 
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:323:19: note: Cost model analysis for part in loop 0:
+  Vector cost: 28
+  Scalar cost: 32
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:323:19: note: Costing subgraph: 
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:323:19: note: node 0x560b5dc4c678 (max_nunits=2, refcnt=1) vector(2) long long int
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:323:19: note: op template: papi.values[0] = 0;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:323:19: note: 	stmt 0 papi.values[0] = 0;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:323:19: note: 	stmt 1 papi.values[1] = 0;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:323:19: note: 	children 0x560b5dc4c6f8
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:323:19: note: node (constant) 0x560b5dc4c6f8 (max_nunits=1, refcnt=1) vector(2) long long int
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:323:19: note: 	{ 0, 0 }
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:323:19: note: Cost model analysis: 
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:323:19: note: Cost model analysis for part in loop 0:
+  Vector cost: 28
+  Scalar cost: 32
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:331:17: note: Costing subgraph: 
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:331:17: note: node 0x560b5dc4c7f8 (max_nunits=4, refcnt=1) vector(4) long unsigned int
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:331:17: note: op template: .omp_data_o.116.zo = _73;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:331:17: note: 	stmt 0 .omp_data_o.116.zo = _73;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:331:17: note: 	stmt 1 .omp_data_o.116.Ex = Ex_76;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:331:17: note: 	stmt 2 .omp_data_o.116.Ey = Ey_78;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:331:17: note: 	stmt 3 .omp_data_o.116.Ez = Ez_80;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:331:17: note: 	children 0x560b5dc4c8f8
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:331:17: note: node (external) 0x560b5dc4c8f8 (max_nunits=1, refcnt=1) vector(4) long unsigned int
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:331:17: note: 	{ _73, Ex_76, Ey_78, Ez_80 }
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:331:17: note: Cost model analysis: 
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:331:17: note: Cost model analysis for part in loop 2:
+  Vector cost: 60
+  Scalar cost: 64
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:331:17: note: Costing subgraph: 
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:331:17: note: node 0x560b5dc4c9f8 (max_nunits=2, refcnt=1) vector(2) long unsigned int
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:331:17: note: op template: .omp_data_o.116.Hx = Hx_82;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:331:17: note: 	stmt 0 .omp_data_o.116.Hx = Hx_82;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:331:17: note: 	stmt 1 .omp_data_o.116.Hy = Hy_84;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:331:17: note: 	children 0x560b5dc4cb78
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:331:17: note: node (external) 0x560b5dc4cb78 (max_nunits=1, refcnt=1) vector(2) long unsigned int
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:331:17: note: 	{ Hx_82, Hy_84 }
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:331:17: note: Cost model analysis: 
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:331:17: note: Cost model analysis for part in loop 2:
+  Vector cost: 32
+  Scalar cost: 32
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:348:17: note: Costing subgraph: 
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:348:17: note: node 0x560b5dc4cbf8 (max_nunits=4, refcnt=1) vector(4) long unsigned int
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:348:17: note: op template: .omp_data_o.117.zo = _73;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:348:17: note: 	stmt 0 .omp_data_o.117.zo = _73;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:348:17: note: 	stmt 1 .omp_data_o.117.Ex = Ex_76;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:348:17: note: 	stmt 2 .omp_data_o.117.Ey = Ey_78;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:348:17: note: 	stmt 3 .omp_data_o.117.Ez = Ez_80;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:348:17: note: 	stmt 4 .omp_data_o.117.Hx = Hx_82;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:348:17: note: 	stmt 5 .omp_data_o.117.Hy = Hy_84;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:348:17: note: 	stmt 6 .omp_data_o.117.Hz = Hz_86;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:348:17: note: 	stmt 7 .omp_data_o.117.Ca = Ca_88;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:348:17: note: 	children 0x560b5dc4cc78
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:348:17: note: node (external) 0x560b5dc4cc78 (max_nunits=1, refcnt=1) vector(4) long unsigned int
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:348:17: note: 	{ _73, Ex_76, Ey_78, Ez_80, Hx_82, Hy_84, Hz_86, Ca_88 }
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:348:17: note: Cost model analysis: 
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:348:17: note: Cost model analysis for part in loop 2:
+  Vector cost: 120
+  Scalar cost: 128
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:380:13: note: Costing subgraph: 
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:380:13: note: node 0x560b5dc4cd78 (max_nunits=2, refcnt=1) vector(2) long unsigned int
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:380:13: note: op template: .omp_data_o.119.Ex = Ex_76;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:380:13: note: 	stmt 0 .omp_data_o.119.Ex = Ex_76;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:380:13: note: 	stmt 1 .omp_data_o.119.Ey = Ey_78;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:380:13: note: 	children 0x560b5dc4cef8
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:380:13: note: node (external) 0x560b5dc4cef8 (max_nunits=1, refcnt=1) vector(2) long unsigned int
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:380:13: note: 	{ Ex_76, Ey_78 }
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:380:13: note: Cost model analysis: 
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:380:13: note: Cost model analysis for part in loop 0:
+  Vector cost: 32
+  Scalar cost: 32
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: Costing subgraph: 
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: node 0x560b5dc4ce78 (max_nunits=2, refcnt=1) vector(2) int
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: op template: _144(D)->steps = steps_117(D);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: 	stmt 0 _144(D)->steps = steps_117(D);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: 	stmt 1 _144(D)->threads = num_threads_69(D);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: 	children 0x560b5dc4cf78
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: node (external) 0x560b5dc4cf78 (max_nunits=1, refcnt=1) vector(2) int
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: 	{ steps_117(D), num_threads_69(D) }
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: Cost model analysis: 
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: Cost model analysis for part in loop 0:
+  Vector cost: 32
+  Scalar cost: 32
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: Costing subgraph: 
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: node 0x560b5dc4cff8 (max_nunits=2, refcnt=1) vector(2) double
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: op template: _144(D)->wall_sec = elapsed_138;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: 	stmt 0 _144(D)->wall_sec = elapsed_138;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: 	stmt 1 _144(D)->gflops = iftmp.102_65;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: 	children 0x560b5dc4d0f8
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: node (external) 0x560b5dc4d0f8 (max_nunits=1, refcnt=1) vector(2) double
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: 	{ elapsed_138, iftmp.102_65 }
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: Cost model analysis: 
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: Cost model analysis for part in loop 0:
+  Vector cost: 20
+  Scalar cost: 32
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: Costing subgraph: 
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: node 0x560b5dc4d178 (max_nunits=2, refcnt=1) vector(2) long long int
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: op template: _144(D)->l3_tca = l3_tca_303;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: 	stmt 0 _144(D)->l3_tca = l3_tca_303;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: 	stmt 1 _144(D)->l3_tcm = l3_tcm_305;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: 	children 0x560b5dc4d1f8
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: node 0x560b5dc4d1f8 (max_nunits=2, refcnt=1) vector(2) long long int
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: op template: l3_tca_303 = PHI <-1(62), l3_tca_302(35)>
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: 	stmt 0 l3_tca_303 = PHI <-1(62), l3_tca_302(35)>
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: 	stmt 1 l3_tcm_305 = PHI <-1(62), l3_tcm_304(35)>
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: 	children 0x560b5dc4d278 0x560b5dc4d4f8
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: node (constant) 0x560b5dc4d278 (max_nunits=1, refcnt=1) vector(2) long long int
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: 	{ -1, -1 }
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: node (external) 0x560b5dc4d4f8 (max_nunits=1, refcnt=1) vector(2) long long int
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: 	{ l3_tca_302, l3_tcm_304 }
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: Cost model analysis: 
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: Cost model analysis for part in loop 0:
+  Vector cost: 56
+  Scalar cost: 40
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: missed: not vectorized: vectorization is not profitable.
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: Costing subgraph: 
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: node 0x560b5dc4d3f8 (max_nunits=2, refcnt=1) vector(2) double
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: op template: _144(D)->energy_checksum = _245;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: 	stmt 0 _144(D)->energy_checksum = _245;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: 	stmt 1 _144(D)->rcs_proxy = rcs_acc_257;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: 	children 0x560b5dc4d578
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: node (external) 0x560b5dc4d578 (max_nunits=1, refcnt=1) vector(2) double
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: 	{ _245, rcs_acc_257 }
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: Cost model analysis: 
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: Cost model analysis for part in loop 0:
+  Vector cost: 20
+  Scalar cost: 32
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: Basic block will be vectorized using SLP
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:305:13: optimized: basic block part vectorized using 32 byte vectors
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:305:13: note: Vectorizing SLP tree:
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:305:13: note: node 0x560b5dc4c378 (max_nunits=4, refcnt=1) vector(4) long unsigned int
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:305:13: note: op template: .omp_data_o.115.zo = _73;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:305:13: note: 	stmt 0 .omp_data_o.115.zo = _73;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:305:13: note: 	stmt 1 .omp_data_o.115.Ex = Ex_76;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:305:13: note: 	stmt 2 .omp_data_o.115.Ey = Ey_78;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:305:13: note: 	stmt 3 .omp_data_o.115.Ez = Ez_80;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:305:13: note: 	stmt 4 .omp_data_o.115.Hx = Hx_82;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:305:13: note: 	stmt 5 .omp_data_o.115.Hy = Hy_84;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:305:13: note: 	stmt 6 .omp_data_o.115.Hz = Hz_86;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:305:13: note: 	stmt 7 .omp_data_o.115.Ca = Ca_88;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:305:13: note: 	children 0x560b5dc4c478
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:305:13: note: node (external) 0x560b5dc4c478 (max_nunits=1, refcnt=1) vector(4) long unsigned int
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:305:13: note: 	{ _73, Ex_76, Ey_78, Ez_80, Hx_82, Hy_84, Hz_86, Ca_88 }
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:305:13: note: ------>vectorizing SLP node starting from: .omp_data_o.115.zo = _73;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:305:13: note: vect_is_simple_use: operand aligned_alloc (64, _1), type of def: internal
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:305:13: note: vect_is_simple_use: operand aligned_alloc (64, _1), type of def: internal
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:305:13: note: vect_is_simple_use: operand aligned_alloc (64, _1), type of def: internal
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:305:13: note: vect_is_simple_use: operand aligned_alloc (64, _1), type of def: internal
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:305:13: note: vect_is_simple_use: operand aligned_alloc (64, _1), type of def: internal
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:305:13: note: vect_is_simple_use: operand aligned_alloc (64, _1), type of def: internal
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:305:13: note: vect_is_simple_use: operand aligned_alloc (64, _1), type of def: internal
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:305:13: note: conflicting alias set types.
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:305:13: note: transform store. ncopies = 1
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:305:13: note: create vector_type-pointer variable to type: vector(4) long unsigned int  vectorizing a pointer ref: .omp_data_o.115.zo
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:305:13: note: created &.omp_data_o.115.zo
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:305:13: note: add new stmt: MEM <vector(4) long unsigned int> [(void *)&.omp_data_o.115 + 8B] = _243;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:305:13: note: add new stmt: MEM <vector(4) long unsigned int> [(void *)&.omp_data_o.115 + 40B] = _294;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:305:13: note: vectorizing stmts using SLP.
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:323:19: optimized: basic block part vectorized using 2 byte vectors
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:323:19: note: Vectorizing SLP tree:
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:323:19: note: node 0x560b5dc4c578 (max_nunits=2, refcnt=1) vector(2) unsigned char
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:323:19: note: op template: papi.active = 0;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:323:19: note: 	stmt 0 papi.active = 0;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:323:19: note: 	stmt 1 papi.has_tca = 0;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:323:19: note: 	children 0x560b5dc4c5f8
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:323:19: note: node (constant) 0x560b5dc4c5f8 (max_nunits=1, refcnt=1) vector(2) unsigned char
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:323:19: note: 	{ 0, 0 }
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:323:19: note: ------>vectorizing SLP node starting from: papi.active = 0;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:323:19: note: vect_is_simple_use: operand 0, type of def: constant
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:323:19: note: transform store. ncopies = 1
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:323:19: note: create vector_type-pointer variable to type: vector(2) unsigned char  vectorizing a pointer ref: papi.active
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:323:19: note: created &papi
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:323:19: note: add new stmt: MEM <vector(2) unsigned char> [(bool *)&papi] = { 0, 0 };
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:323:19: note: vectorizing stmts using SLP.
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:323:19: optimized: basic block part vectorized using 16 byte vectors
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:323:19: note: Vectorizing SLP tree:
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:323:19: note: node 0x560b5dc4c678 (max_nunits=2, refcnt=1) vector(2) long long int
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:323:19: note: op template: papi.values[0] = 0;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:323:19: note: 	stmt 0 papi.values[0] = 0;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:323:19: note: 	stmt 1 papi.values[1] = 0;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:323:19: note: 	children 0x560b5dc4c6f8
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:323:19: note: node (constant) 0x560b5dc4c6f8 (max_nunits=1, refcnt=1) vector(2) long long int
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:323:19: note: 	{ 0, 0 }
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:323:19: note: ------>vectorizing SLP node starting from: papi.values[0] = 0;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:323:19: note: vect_is_simple_use: operand 0, type of def: constant
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:323:19: note: transform store. ncopies = 1
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:323:19: note: create vector_type-pointer variable to type: vector(2) long long int  vectorizing a pointer ref: papi.values[0]
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:323:19: note: created &papi.values[0]
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:323:19: note: add new stmt: MEM <vector(2) long long int> [(long long int *)&papi + 8B] = { 0, 0 };
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:323:19: note: vectorizing stmts using SLP.
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:331:17: optimized: basic block part vectorized using 32 byte vectors
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:331:17: note: Vectorizing SLP tree:
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:331:17: note: node 0x560b5dc4c7f8 (max_nunits=4, refcnt=1) vector(4) long unsigned int
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:331:17: note: op template: .omp_data_o.116.zo = _73;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:331:17: note: 	stmt 0 .omp_data_o.116.zo = _73;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:331:17: note: 	stmt 1 .omp_data_o.116.Ex = Ex_76;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:331:17: note: 	stmt 2 .omp_data_o.116.Ey = Ey_78;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:331:17: note: 	stmt 3 .omp_data_o.116.Ez = Ez_80;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:331:17: note: 	children 0x560b5dc4c8f8
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:331:17: note: node (external) 0x560b5dc4c8f8 (max_nunits=1, refcnt=1) vector(4) long unsigned int
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:331:17: note: 	{ _73, Ex_76, Ey_78, Ez_80 }
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:331:17: note: ------>vectorizing SLP node starting from: .omp_data_o.116.zo = _73;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:331:17: note: vect_is_simple_use: operand aligned_alloc (64, _1), type of def: internal
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:331:17: note: vect_is_simple_use: operand aligned_alloc (64, _1), type of def: internal
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:331:17: note: vect_is_simple_use: operand aligned_alloc (64, _1), type of def: internal
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:331:17: note: conflicting alias set types.
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:331:17: note: transform store. ncopies = 1
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:331:17: note: create vector_type-pointer variable to type: vector(4) long unsigned int  vectorizing a pointer ref: .omp_data_o.116.zo
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:331:17: note: created &.omp_data_o.116.zo
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:331:17: note: add new stmt: MEM <vector(4) long unsigned int> [(void *)&.omp_data_o.116 + 8B] = _238;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:331:17: note: vectorizing stmts using SLP.
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:331:17: optimized: basic block part vectorized using 16 byte vectors
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:331:17: note: Vectorizing SLP tree:
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:331:17: note: node 0x560b5dc4c9f8 (max_nunits=2, refcnt=1) vector(2) long unsigned int
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:331:17: note: op template: .omp_data_o.116.Hx = Hx_82;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:331:17: note: 	stmt 0 .omp_data_o.116.Hx = Hx_82;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:331:17: note: 	stmt 1 .omp_data_o.116.Hy = Hy_84;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:331:17: note: 	children 0x560b5dc4cb78
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:331:17: note: node (external) 0x560b5dc4cb78 (max_nunits=1, refcnt=1) vector(2) long unsigned int
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:331:17: note: 	{ Hx_82, Hy_84 }
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:331:17: note: ------>vectorizing SLP node starting from: .omp_data_o.116.Hx = Hx_82;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:331:17: note: vect_is_simple_use: operand aligned_alloc (64, _1), type of def: internal
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:331:17: note: transform store. ncopies = 1
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:331:17: note: create vector_type-pointer variable to type: vector(2) long unsigned int  vectorizing a pointer ref: .omp_data_o.116.Hx
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:331:17: note: created &.omp_data_o.116.Hx
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:331:17: note: add new stmt: MEM <vector(2) long unsigned int> [(float * *)&.omp_data_o.116 + 40B] = _64;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:331:17: note: vectorizing stmts using SLP.
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:348:17: optimized: basic block part vectorized using 32 byte vectors
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:348:17: note: Vectorizing SLP tree:
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:348:17: note: node 0x560b5dc4cbf8 (max_nunits=4, refcnt=1) vector(4) long unsigned int
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:348:17: note: op template: .omp_data_o.117.zo = _73;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:348:17: note: 	stmt 0 .omp_data_o.117.zo = _73;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:348:17: note: 	stmt 1 .omp_data_o.117.Ex = Ex_76;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:348:17: note: 	stmt 2 .omp_data_o.117.Ey = Ey_78;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:348:17: note: 	stmt 3 .omp_data_o.117.Ez = Ez_80;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:348:17: note: 	stmt 4 .omp_data_o.117.Hx = Hx_82;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:348:17: note: 	stmt 5 .omp_data_o.117.Hy = Hy_84;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:348:17: note: 	stmt 6 .omp_data_o.117.Hz = Hz_86;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:348:17: note: 	stmt 7 .omp_data_o.117.Ca = Ca_88;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:348:17: note: 	children 0x560b5dc4cc78
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:348:17: note: node (external) 0x560b5dc4cc78 (max_nunits=1, refcnt=1) vector(4) long unsigned int
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:348:17: note: 	{ _73, Ex_76, Ey_78, Ez_80, Hx_82, Hy_84, Hz_86, Ca_88 }
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:348:17: note: ------>vectorizing SLP node starting from: .omp_data_o.117.zo = _73;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:348:17: note: vect_is_simple_use: operand aligned_alloc (64, _1), type of def: internal
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:348:17: note: vect_is_simple_use: operand aligned_alloc (64, _1), type of def: internal
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:348:17: note: vect_is_simple_use: operand aligned_alloc (64, _1), type of def: internal
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:348:17: note: vect_is_simple_use: operand aligned_alloc (64, _1), type of def: internal
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:348:17: note: vect_is_simple_use: operand aligned_alloc (64, _1), type of def: internal
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:348:17: note: vect_is_simple_use: operand aligned_alloc (64, _1), type of def: internal
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:348:17: note: vect_is_simple_use: operand aligned_alloc (64, _1), type of def: internal
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:348:17: note: conflicting alias set types.
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:348:17: note: transform store. ncopies = 1
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:348:17: note: create vector_type-pointer variable to type: vector(4) long unsigned int  vectorizing a pointer ref: .omp_data_o.117.zo
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:348:17: note: created &.omp_data_o.117.zo
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:348:17: note: add new stmt: MEM <vector(4) long unsigned int> [(void *)&.omp_data_o.117 + 8B] = _118;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:348:17: note: add new stmt: MEM <vector(4) long unsigned int> [(void *)&.omp_data_o.117 + 40B] = _54;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:348:17: note: vectorizing stmts using SLP.
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:380:13: optimized: basic block part vectorized using 16 byte vectors
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:380:13: note: Vectorizing SLP tree:
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:380:13: note: node 0x560b5dc4cd78 (max_nunits=2, refcnt=1) vector(2) long unsigned int
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:380:13: note: op template: .omp_data_o.119.Ex = Ex_76;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:380:13: note: 	stmt 0 .omp_data_o.119.Ex = Ex_76;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:380:13: note: 	stmt 1 .omp_data_o.119.Ey = Ey_78;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:380:13: note: 	children 0x560b5dc4cef8
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:380:13: note: node (external) 0x560b5dc4cef8 (max_nunits=1, refcnt=1) vector(2) long unsigned int
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:380:13: note: 	{ Ex_76, Ey_78 }
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:380:13: note: ------>vectorizing SLP node starting from: .omp_data_o.119.Ex = Ex_76;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:380:13: note: vect_is_simple_use: operand aligned_alloc (64, _1), type of def: internal
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:380:13: note: transform store. ncopies = 1
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:380:13: note: create vector_type-pointer variable to type: vector(2) long unsigned int  vectorizing a pointer ref: .omp_data_o.119.Ex
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:380:13: note: created &.omp_data_o.119.Ex
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:380:13: note: add new stmt: MEM <vector(2) long unsigned int> [(float * *)&.omp_data_o.119 + 8B] = _189;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:380:13: note: vectorizing stmts using SLP.
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: optimized: basic block part vectorized using 8 byte vectors
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: Vectorizing SLP tree:
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: node 0x560b5dc4ce78 (max_nunits=2, refcnt=1) vector(2) int
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: op template: _144(D)->steps = steps_117(D);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: 	stmt 0 _144(D)->steps = steps_117(D);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: 	stmt 1 _144(D)->threads = num_threads_69(D);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: 	children 0x560b5dc4cf78
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: node (external) 0x560b5dc4cf78 (max_nunits=1, refcnt=1) vector(2) int
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: 	{ steps_117(D), num_threads_69(D) }
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: ------>vectorizing SLP node starting from: _144(D)->steps = steps_117(D);
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: vect_is_simple_use: operand num_threads_69(D), type of def: external
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: transform store. ncopies = 1
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: create vector_type-pointer variable to type: vector(2) int  vectorizing a pointer ref: _144(D)->steps
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: created vectp.506_314
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: add new stmt: MEM <vector(2) int> [(int *)vectp.506_314] = _313;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: vectorizing stmts using SLP.
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: optimized: basic block part vectorized using 16 byte vectors
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: Vectorizing SLP tree:
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: node 0x560b5dc4cff8 (max_nunits=2, refcnt=1) vector(2) double
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: op template: _144(D)->wall_sec = elapsed_138;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: 	stmt 0 _144(D)->wall_sec = elapsed_138;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: 	stmt 1 _144(D)->gflops = iftmp.102_65;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: 	children 0x560b5dc4d0f8
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: node (external) 0x560b5dc4d0f8 (max_nunits=1, refcnt=1) vector(2) double
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: 	{ elapsed_138, iftmp.102_65 }
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: ------>vectorizing SLP node starting from: _144(D)->wall_sec = elapsed_138;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: vect_is_simple_use: operand iftmp.102_65 = PHI <iftmp.102_142(37), 0.0(66)>, type of def: internal
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: transform store. ncopies = 1
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: create vector_type-pointer variable to type: vector(2) double  vectorizing a pointer ref: _144(D)->wall_sec
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: created vectp.508_317
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: add new stmt: MEM <vector(2) double> [(double *)vectp.508_317] = _316;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: vectorizing stmts using SLP.
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: optimized: basic block part vectorized using 16 byte vectors
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: Vectorizing SLP tree:
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: node 0x560b5dc4d3f8 (max_nunits=2, refcnt=1) vector(2) double
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: op template: _144(D)->energy_checksum = _245;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: 	stmt 0 _144(D)->energy_checksum = _245;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: 	stmt 1 _144(D)->rcs_proxy = rcs_acc_257;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: 	children 0x560b5dc4d578
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: node (external) 0x560b5dc4d578 (max_nunits=1, refcnt=1) vector(2) double
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: 	{ _245, rcs_acc_257 }
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: ------>vectorizing SLP node starting from: _144(D)->energy_checksum = _245;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: vect_is_simple_use: operand rcs_acc_257 = PHI <rcs_acc_252(61), 0.0(50)>, type of def: internal
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: transform store. ncopies = 1
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: create vector_type-pointer variable to type: vector(2) double  vectorizing a pointer ref: _144(D)->energy_checksum
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: created vectp.510_320
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: add new stmt: MEM <vector(2) double> [(double *)vectp.510_320] = _319;
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: vectorizing stmts using SLP.
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:400:12: note: ***** The result for vector mode V32QI would be the same
+/usr/include/c++/14/ostream:676:18: missed: statement clobbers memory: std::__ostream_insert<char, std::char_traits<char> > (&cerr, "Usage: ", 7);
+/usr/include/c++/14/bits/char_traits.h:391:25: missed: statement clobbers memory: _15 = __builtin_strlen (prog_2(D));
+/usr/include/c++/14/ostream:676:18: missed: statement clobbers memory: std::__ostream_insert<char, std::char_traits<char> > (&cerr, prog_2(D), _16);
+/usr/include/c++/14/bits/basic_ios.h:162:20: missed: statement clobbers memory: std::basic_ios<char>::clear (_20, _22);
+/usr/include/c++/14/ostream:676:18: missed: statement clobbers memory: std::__ostream_insert<char, std::char_traits<char> > (&cerr, " [options]\n", 11);
+/usr/include/c++/14/ostream:676:18: missed: statement clobbers memory: std::__ostream_insert<char, std::char_traits<char> > (&cerr, "  --layout <aorder|zorder|both>  Memory layout (default: both)\n", 63);
+/usr/include/c++/14/ostream:676:18: missed: statement clobbers memory: std::__ostream_insert<char, std::char_traits<char> > (&cerr, "  --n <int>                      Cubic grid size N (e.g., 128, 256, 512, 1024)\n", 79);
+/usr/include/c++/14/ostream:676:18: missed: statement clobbers memory: std::__ostream_insert<char, std::char_traits<char> > (&cerr, "  --steps <int>                  Number of FDTD timesteps (default: 10)\n", 72);
+/usr/include/c++/14/ostream:676:18: missed: statement clobbers memory: std::__ostream_insert<char, std::char_traits<char> > (&cerr, "  --threads <int>                OpenMP thread count (default: omp_get_max_threads)\n", 84);
+/usr/include/c++/14/ostream:676:18: missed: statement clobbers memory: std::__ostream_insert<char, std::char_traits<char> > (&cerr, "  --verify                       Verify A-order vs Z-order numerical equivalence\n", 81);
+/usr/include/c++/14/ostream:676:18: missed: statement clobbers memory: std::__ostream_insert<char, std::char_traits<char> > (&cerr, "  --header                       Print CSV header line before data\n", 67);
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:12:1: note: ***** Analysis failed with vector mode V4DI
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:12:1: note: ***** Skipping vector mode V32QI, which would repeat the analysis for V4DI
+/usr/include/c++/14/bits/basic_string.h:4082:30: missed: statement clobbers memory: _43 = std::__ostream_insert<char, std::char_traits<char> > (&cout, _42, _41);
+/usr/include/c++/14/ostream:676:18: missed: statement clobbers memory: std::__ostream_insert<char, std::char_traits<char> > (_43, ",", 1);
+/usr/include/c++/14/ostream:179:25: missed: statement clobbers memory: _39 = std::basic_ostream<char>::_M_insert<long unsigned int> (_43, _1);
+/usr/include/c++/14/ostream:676:18: missed: statement clobbers memory: std::__ostream_insert<char, std::char_traits<char> > (_39, ",", 1);
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:17:29: missed: statement clobbers memory: _13 = std::basic_ostream<char>::operator<< (_39, _2);
+/usr/include/c++/14/ostream:676:18: missed: statement clobbers memory: std::__ostream_insert<char, std::char_traits<char> > (_13, ",", 1);
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:18:31: missed: statement clobbers memory: _15 = std::basic_ostream<char>::operator<< (_13, _3);
+/usr/include/c++/14/ostream:676:18: missed: statement clobbers memory: std::__ostream_insert<char, std::char_traits<char> > (_15, ",", 1);
+/usr/include/c++/14/ostream:232:25: missed: statement clobbers memory: _34 = std::basic_ostream<char>::_M_insert<double> (_15, _4);
+/usr/include/c++/14/ostream:676:18: missed: statement clobbers memory: std::__ostream_insert<char, std::char_traits<char> > (_34, ",", 1);
+/usr/include/c++/14/ostream:232:25: missed: statement clobbers memory: _29 = std::basic_ostream<char>::_M_insert<double> (_34, _5);
+/usr/include/c++/14/ostream:676:18: missed: statement clobbers memory: std::__ostream_insert<char, std::char_traits<char> > (_29, ",", 1);
+/usr/include/c++/14/ostream:212:25: missed: statement clobbers memory: _28 = std::basic_ostream<char>::_M_insert<long long int> (_29, _6);
+/usr/include/c++/14/ostream:676:18: missed: statement clobbers memory: std::__ostream_insert<char, std::char_traits<char> > (_28, ",", 1);
+/usr/include/c++/14/ostream:212:25: missed: statement clobbers memory: _27 = std::basic_ostream<char>::_M_insert<long long int> (_28, _7);
+/usr/include/c++/14/ostream:676:18: missed: statement clobbers memory: std::__ostream_insert<char, std::char_traits<char> > (_27, ",", 1);
+/usr/include/c++/14/ostream:232:25: missed: statement clobbers memory: _22 = std::basic_ostream<char>::_M_insert<double> (_27, _8);
+/usr/include/c++/14/ostream:676:18: missed: statement clobbers memory: std::__ostream_insert<char, std::char_traits<char> > (_22, ",", 1);
+/usr/include/c++/14/ostream:232:25: missed: statement clobbers memory: _17 = std::basic_ostream<char>::_M_insert<double> (_22, _9);
+/usr/include/c++/14/ostream:676:18: missed: statement clobbers memory: std::__ostream_insert<char, std::char_traits<char> > (_17, "\n", 1);
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:25:1: note: ***** Analysis failed with vector mode V4DI
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:25:1: note: ***** Skipping vector mode V32QI, which would repeat the analysis for V4DI
+/usr/include/c++/14/bits/char_traits.h:391:25: missed: statement clobbers memory: _8 = __builtin_strlen (__rhs_5(D));
+/usr/include/c++/14/bits/char_traits.h:381:25: missed: statement clobbers memory: _6 = __builtin_memcmp (_4, __rhs_5(D), _7);
+/usr/include/c++/14/bits/basic_string.h:3776:63: note: ***** Analysis failed with vector mode V4DI
+/usr/include/c++/14/bits/basic_string.h:3776:63: note: ***** Skipping vector mode V32QI, which would repeat the analysis for V4DI
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:35:23: missed: couldn't vectorize loop
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:35:23: missed: not vectorized: could not determine main exit from loop with multiple exits.
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:27:5: note: vectorized 0 loops in function.
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:27:5: missed: splitting region at control altering definition _205 = std::__cxx11::basic_string<char>::_M_create (&arg, &__dnew, 0);
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:28:26: missed: statement clobbers memory: std::__cxx11::basic_string<char>::__ct_base .constprop (&layout, "both");
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:31:38: missed: statement clobbers memory: threads_64 = omp_get_max_threads ();
+/usr/include/c++/14/bits/char_traits.h:391:25: missed: statement clobbers memory: _201 = __builtin_strlen (_4);
+/usr/include/c++/14/bits/basic_string.tcc:229:13: missed: not vectorized: statement can throw an exception: _205 = std::__cxx11::basic_string<char>::_M_create (&arg, &__dnew, 0);
+/usr/include/c++/14/bits/basic_string.tcc:229:13: note: ***** Analysis failed with vector mode V4DI
+/usr/include/c++/14/bits/basic_string.tcc:229:13: note: ***** Skipping vector mode V32QI, which would repeat the analysis for V4DI
+/usr/include/c++/14/bits/basic_string.tcc:229:13: missed: splitting region at dominance boundary bb12
+/usr/include/c++/14/bits/basic_string.h:255:31: note: ***** Analysis failed with vector mode V4DI
+/usr/include/c++/14/bits/basic_string.h:255:31: note: ***** Skipping vector mode V32QI, which would repeat the analysis for V4DI
+/usr/include/c++/14/bits/basic_string.h:255:31: missed: splitting region at dominance boundary bb13
+/usr/include/c++/14/bits/char_traits.h:427:49: missed: statement clobbers memory: __builtin_memcpy (_419, _4, _201);
+/usr/include/c++/14/bits/basic_string.h:228:28: note: ***** Analysis failed with vector mode V4DI
+/usr/include/c++/14/bits/basic_string.h:228:28: note: ***** Skipping vector mode V32QI, which would repeat the analysis for V4DI
+/usr/include/c++/14/bits/basic_string.h:228:28: missed: splitting region at control altering definition _266 = std::__cxx11::basic_string<char>::_M_create (&D.74897, &__dnew, 0);
+/usr/include/c++/14/bits/char_traits.h:381:25: missed: statement clobbers memory: _259 = __builtin_memcmp (_232, "--threads", _212);
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:44:32: missed: not vectorized: statement can throw an exception: std::__cxx11::basic_string<char>::__ct_base .constprop (&D.74899, _24);
+/usr/include/c++/14/ext/string_conversions.h:82:34: missed: statement clobbers memory: _297 = strtol (_75, &__endptr, 10);
+/usr/include/c++/14/bits/basic_string.h:809:19: missed: statement clobbers memory: std::__cxx11::basic_string<char>::_M_dispose (&D.74899);
+/usr/include/c++/14/bits/char_traits.h:381:25: missed: statement clobbers memory: _228 = __builtin_memcmp (_312, "--steps", 7);
+/usr/include/c++/14/bits/char_traits.h:391:25: missed: statement clobbers memory: _262 = __builtin_strlen (_19);
+/usr/include/c++/14/bits/basic_string.tcc:229:13: missed: not vectorized: statement can throw an exception: _266 = std::__cxx11::basic_string<char>::_M_create (&D.74897, &__dnew, 0);
+/usr/include/c++/14/bits/basic_string.tcc:229:13: note: ***** Analysis failed with vector mode V4DI
+/usr/include/c++/14/bits/basic_string.tcc:229:13: note: ***** Skipping vector mode V32QI, which would repeat the analysis for V4DI
+/usr/include/c++/14/bits/basic_string.tcc:229:13: missed: splitting region at dominance boundary bb62
+/usr/include/c++/14/bits/basic_string.h:255:31: note: ***** Analysis failed with vector mode V4DI
+/usr/include/c++/14/bits/basic_string.h:255:31: note: ***** Skipping vector mode V32QI, which would repeat the analysis for V4DI
+/usr/include/c++/14/bits/basic_string.h:255:31: missed: splitting region at dominance boundary bb63
+/usr/include/c++/14/bits/char_traits.h:427:49: missed: statement clobbers memory: __builtin_memcpy (_130, _19, _262);
+/usr/include/c++/14/bits/char_traits.h:427:49: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/14/bits/char_traits.h:427:49: missed: splitting region at dominance boundary bb20
+/usr/include/c++/14/ext/string_conversions.h:82:34: missed: statement clobbers memory: _275 = strtol (_140, &__endptr, 10);
+/usr/include/c++/14/bits/new_allocator.h:172:26: missed: statement clobbers memory: operator delete (_284, _287);
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:42:30: note: ***** Analysis failed with vector mode V4DI
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:42:30: note: ***** Skipping vector mode V32QI, which would repeat the analysis for V4DI
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:42:30: missed: splitting region at control altering definition _235 = std::__cxx11::basic_string<char>::_M_create (&D.74895, &__dnew, 0);
+/usr/include/c++/14/bits/char_traits.h:381:25: missed: statement clobbers memory: _223 = __builtin_memcmp (_257, "--n", 3);
+/usr/include/c++/14/bits/char_traits.h:391:25: missed: statement clobbers memory: _231 = __builtin_strlen (_14);
+/usr/include/c++/14/bits/basic_string.tcc:229:13: missed: not vectorized: statement can throw an exception: _235 = std::__cxx11::basic_string<char>::_M_create (&D.74895, &__dnew, 0);
+/usr/include/c++/14/bits/basic_string.tcc:229:13: note: ***** Analysis failed with vector mode V4DI
+/usr/include/c++/14/bits/basic_string.tcc:229:13: note: ***** Skipping vector mode V32QI, which would repeat the analysis for V4DI
+/usr/include/c++/14/bits/basic_string.tcc:229:13: missed: splitting region at dominance boundary bb33
+/usr/include/c++/14/bits/basic_string.h:255:31: note: ***** Analysis failed with vector mode V4DI
+/usr/include/c++/14/bits/basic_string.h:255:31: note: ***** Skipping vector mode V32QI, which would repeat the analysis for V4DI
+/usr/include/c++/14/bits/basic_string.h:255:31: missed: splitting region at dominance boundary bb34
+/usr/include/c++/14/bits/char_traits.h:427:49: missed: statement clobbers memory: __builtin_memcpy (_141, _14, _231);
+/usr/include/c++/14/bits/char_traits.h:427:49: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/14/bits/char_traits.h:427:49: missed: splitting region at dominance boundary bb14
+/usr/include/c++/14/ext/string_conversions.h:82:34: missed: statement clobbers memory: _244 = strtoul (_129, &__endptr, 10);
+/usr/include/c++/14/bits/new_allocator.h:172:26: missed: statement clobbers memory: operator delete (_250, _253);
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:40:47: note: ***** Analysis failed with vector mode V4DI
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:40:47: note: ***** Skipping vector mode V32QI, which would repeat the analysis for V4DI
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:40:47: missed: splitting region at dominance boundary bb80
+/usr/include/c++/14/bits/char_traits.h:381:25: missed: statement clobbers memory: _215 = __builtin_memcmp (_200, "--layout", 8);
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:37:31: note: ***** Analysis failed with vector mode V4DI
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:37:31: note: ***** Skipping vector mode V32QI, which would repeat the analysis for V4DI
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:37:31: missed: splitting region at dominance boundary bb19
+/usr/include/c++/14/bits/char_traits.h:381:25: missed: statement clobbers memory: _293 = __builtin_memcmp (prephitmp_133, "--verify", 8);
+/usr/include/c++/14/bits/char_traits.h:381:25: missed: statement clobbers memory: _309 = __builtin_memcmp (prephitmp_133, "--header", 8);
+/usr/include/c++/14/bits/basic_string.h:269:2: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/14/bits/basic_string.h:269:2: missed: splitting region at dominance boundary bb110
+/usr/include/c++/14/bits/char_traits.h:391:25: missed: statement clobbers memory: _217 = __builtin_strlen (_9);
+/usr/include/c++/14/bits/basic_string.h:1695:19: missed: not vectorized: statement can throw an exception: std::__cxx11::basic_string<char>::_M_replace (&layout, 0, _218, _9, _217);
+/usr/include/c++/14/bits/basic_string.h:1695:19: note: ***** Analysis failed with vector mode V4DI
+/usr/include/c++/14/bits/basic_string.h:1695:19: note: ***** Skipping vector mode V32QI, which would repeat the analysis for V4DI
+/usr/include/c++/14/bits/basic_string.h:1695:19: missed: splitting region at dominance boundary bb112
+/usr/include/c++/14/bits/basic_string.h:269:2: note: ***** Analysis failed with vector mode V4DI
+/usr/include/c++/14/bits/basic_string.h:269:2: note: ***** Skipping vector mode V32QI, which would repeat the analysis for V4DI
+/usr/include/c++/14/bits/basic_string.h:269:2: missed: splitting region at dominance boundary bb111
+/usr/include/c++/14/bits/new_allocator.h:172:26: missed: statement clobbers memory: operator delete (_105, _314);
+/usr/include/c++/14/bits/new_allocator.h:172:26: note: ***** Analysis failed with vector mode V4DI
+/usr/include/c++/14/bits/new_allocator.h:172:26: note: ***** Skipping vector mode V32QI, which would repeat the analysis for V4DI
+/usr/include/c++/14/bits/new_allocator.h:172:26: missed: splitting region at dominance boundary bb113
+/usr/include/c++/14/bits/basic_string.h:271:6: note: ***** Analysis failed with vector mode V4DI
+/usr/include/c++/14/bits/basic_string.h:271:6: note: ***** Skipping vector mode V32QI, which would repeat the analysis for V4DI
+/usr/include/c++/14/bits/basic_string.h:271:6: missed: splitting region at dominance boundary bb7
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:35:23: note: ***** Analysis failed with vector mode VOID
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:35:23: missed: splitting region at dominance boundary bb200
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:35:23: note: ***** Analysis failed with vector mode VOID
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:35:23: missed: splitting region at dominance boundary bb212
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:35:23: note: ***** Analysis failed with vector mode VOID
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:35:23: missed: splitting region at dominance boundary bb221
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:35:23: note: ***** Analysis failed with vector mode VOID
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:35:23: missed: splitting region at dominance boundary bb225
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:35:23: note: ***** Analysis failed with vector mode VOID
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:35:23: missed: splitting region at dominance boundary bb224
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:35:23: note: ***** Analysis failed with vector mode VOID
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:35:23: missed: splitting region at dominance boundary bb88
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:35:23: note: ***** Analysis failed with vector mode VOID
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:35:23: missed: splitting region at dominance boundary bb85
+/usr/include/c++/14/ext/string_conversions.h:88:27: missed: not vectorized: statement can throw an exception: std::__throw_out_of_range ("stoi");
+/usr/include/c++/14/ext/string_conversions.h:88:27: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/14/ext/string_conversions.h:88:27: missed: splitting region at dominance boundary bb94
+/usr/include/c++/14/ext/string_conversions.h:85:31: missed: not vectorized: statement can throw an exception: std::__throw_invalid_argument ("stoi");
+/usr/include/c++/14/ext/string_conversions.h:85:31: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/14/ext/string_conversions.h:85:31: missed: splitting region at dominance boundary bb83
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:27:5: missed: not vectorized: statement can throw an exception: resx 68
+/usr/include/c++/14/bits/basic_string.h:809:19: missed: statement clobbers memory: std::__cxx11::basic_string<char>::_M_dispose (&D.74899);
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:27:5: missed: not vectorized: statement can throw an exception: resx 32
+/usr/include/c++/14/bits/basic_string.h:809:23: note: ***** Analysis failed with vector mode V8SI
+/usr/include/c++/14/bits/basic_string.h:809:23: note: ***** Skipping vector mode V32QI, which would repeat the analysis for V8SI
+/usr/include/c++/14/bits/basic_string.h:809:23: missed: splitting region at dominance boundary bb204
+/usr/include/c++/14/bits/basic_string.h:809:23: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/14/bits/basic_string.h:809:23: missed: splitting region at dominance boundary bb57
+/usr/include/c++/14/bits/basic_string.h:809:23: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/14/bits/basic_string.h:809:23: missed: splitting region at dominance boundary bb216
+/usr/include/c++/14/bits/basic_string.h:809:23: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/14/bits/basic_string.h:809:23: missed: splitting region at dominance boundary bb215
+/usr/include/c++/14/bits/basic_string.h:809:23: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/14/bits/basic_string.h:809:23: missed: splitting region at dominance boundary bb67
+/usr/include/c++/14/bits/basic_string.h:809:23: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/14/bits/basic_string.h:809:23: missed: splitting region at dominance boundary bb64
+/usr/include/c++/14/ext/string_conversions.h:88:27: missed: not vectorized: statement can throw an exception: std::__throw_out_of_range ("stoi");
+/usr/include/c++/14/ext/string_conversions.h:88:27: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/14/ext/string_conversions.h:88:27: missed: splitting region at dominance boundary bb73
+/usr/include/c++/14/ext/string_conversions.h:85:31: missed: not vectorized: statement can throw an exception: std::__throw_invalid_argument ("stoi");
+/usr/include/c++/14/ext/string_conversions.h:85:31: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/14/ext/string_conversions.h:85:31: missed: splitting region at dominance boundary bb53
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:27:5: missed: not vectorized: statement can throw an exception: resx 67
+/usr/include/c++/14/bits/basic_string.h:809:19: missed: statement clobbers memory: std::__cxx11::basic_string<char>::_M_dispose (&D.74897);
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:27:5: missed: not vectorized: statement can throw an exception: resx 24
+/usr/include/c++/14/bits/basic_string.h:809:23: note: ***** Analysis failed with vector mode V8SI
+/usr/include/c++/14/bits/basic_string.h:809:23: note: ***** Skipping vector mode V32QI, which would repeat the analysis for V8SI
+/usr/include/c++/14/bits/basic_string.h:809:23: missed: splitting region at dominance boundary bb28
+/usr/include/c++/14/bits/basic_string.h:651:28: missed: not vectorized: statement can throw an exception: std::__throw_logic_error ("basic_string: construction from null is not valid");
+/usr/include/c++/14/bits/basic_string.h:651:28: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/14/bits/basic_string.h:651:28: missed: splitting region at dominance boundary bb37
+/usr/include/c++/14/bits/basic_string.h:651:28: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/14/bits/basic_string.h:651:28: missed: splitting region at dominance boundary bb35
+/usr/include/c++/14/ext/string_conversions.h:88:27: missed: not vectorized: statement can throw an exception: std::__throw_out_of_range ("stoul");
+/usr/include/c++/14/ext/string_conversions.h:88:27: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/14/ext/string_conversions.h:88:27: missed: splitting region at dominance boundary bb43
+/usr/include/c++/14/ext/string_conversions.h:85:31: missed: not vectorized: statement can throw an exception: std::__throw_invalid_argument ("stoul");
+/usr/include/c++/14/ext/string_conversions.h:85:31: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/14/ext/string_conversions.h:85:31: missed: splitting region at dominance boundary bb24
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:27:5: missed: not vectorized: statement can throw an exception: resx 66
+/usr/include/c++/14/bits/basic_string.h:809:19: missed: statement clobbers memory: std::__cxx11::basic_string<char>::_M_dispose (&D.74895);
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:27:5: missed: not vectorized: statement can throw an exception: resx 16
+/usr/include/c++/14/bits/basic_string.h:809:23: note: ***** Analysis failed with vector mode V8SI
+/usr/include/c++/14/bits/basic_string.h:809:23: note: ***** Skipping vector mode V32QI, which would repeat the analysis for V8SI
+/usr/include/c++/14/bits/basic_string.h:809:23: missed: splitting region at dominance boundary bb222
+/usr/include/c++/14/bits/basic_string.h:651:28: missed: not vectorized: statement can throw an exception: std::__throw_logic_error ("basic_string: construction from null is not valid");
+/usr/include/c++/14/bits/basic_string.h:651:28: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/14/bits/basic_string.h:651:28: missed: splitting region at dominance boundary bb229
+/usr/include/c++/14/bits/basic_string.h:651:28: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/14/bits/basic_string.h:651:28: missed: splitting region at dominance boundary bb98
+/usr/include/c++/14/bits/basic_string.h:651:28: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/14/bits/basic_string.h:651:28: missed: splitting region at control altering definition _111 = std::__ostream_insert<char, std::char_traits<char> > (&cerr, _113, _85);
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:49:24: missed: statement clobbers memory: _112 = std::operator==<char, std::char_traits<char>, std::allocator<char> > (&arg, "-h");
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:49:39: missed: statement clobbers memory: _114 = std::operator==<char, std::char_traits<char>, std::allocator<char> > (&arg, "--help");
+/usr/include/c++/14/ostream:676:18: missed: not vectorized: statement can throw an exception: std::__ostream_insert<char, std::char_traits<char> > (&cerr, "Unknown argument: ", 18);
+/usr/include/c++/14/bits/basic_string.h:4082:30: missed: not vectorized: statement can throw an exception: _111 = std::__ostream_insert<char, std::char_traits<char> > (&cerr, _113, _85);
+/usr/include/c++/14/bits/basic_string.h:4082:30: note: ***** Analysis failed with vector mode V4DI
+/usr/include/c++/14/bits/basic_string.h:4082:30: note: ***** Skipping vector mode V32QI, which would repeat the analysis for V4DI
+/usr/include/c++/14/bits/basic_string.h:4082:30: missed: splitting region at dominance boundary bb106
+/usr/include/c++/14/bits/basic_string.h:4082:30: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/14/bits/basic_string.h:4082:30: missed: splitting region at dominance boundary bb102
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:53:57: missed: not vectorized: statement can throw an exception: std::operator<< <std::char_traits<char> > (_111, "\n");
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:54:24: missed: not vectorized: statement can throw an exception: print_usage (_26);
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:54:24: note: ***** Analysis failed with vector mode V4DI
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:54:24: note: ***** Skipping vector mode V32QI, which would repeat the analysis for V4DI
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:54:24: missed: splitting region at dominance boundary bb114
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:50:24: missed: not vectorized: statement can throw an exception: print_usage (_25);
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:50:24: note: ***** Analysis failed with vector mode V4DI
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:50:24: note: ***** Skipping vector mode V32QI, which would repeat the analysis for V4DI
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:50:24: missed: splitting region at dominance boundary bb103
+/usr/include/c++/14/bits/basic_string.h:809:19: missed: statement clobbers memory: std::__cxx11::basic_string<char>::_M_dispose (&arg);
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:27:5: note: ***** Analysis failed with vector mode VOID
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:27:5: missed: splitting region at dominance boundary bb176
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:27:5: note: ***** Analysis failed with vector mode VOID
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:27:5: missed: splitting region at dominance boundary bb177
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:27:5: note: ***** Analysis failed with vector mode VOID
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:27:5: missed: splitting region at dominance boundary bb115
+/usr/include/c++/14/bits/basic_string.h:809:19: missed: statement clobbers memory: std::__cxx11::basic_string<char>::_M_dispose (&arg);
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:27:5: missed: not vectorized: statement can throw an exception: resx 12
+/usr/include/c++/14/bits/basic_string.h:809:23: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/14/bits/basic_string.h:809:23: missed: splitting region at dominance boundary bb157
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:60:22: missed: not vectorized: statement can throw an exception: std::operator<< <std::char_traits<char> > (&cout, "layout,grid_n,steps,threads,wall_sec,gflops,l3_tca,l3_tcm,l3_miss_rate,energy_checksum\n");
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:63:5: note: ***** Analysis failed with vector mode VOID
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:63:5: missed: splitting region at control altering definition r_a = run_fdtd_aorder (N_62, steps_102, threads_422); [return slot optimization]
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:82:16: missed: statement clobbers memory: _67 = std::operator==<char, std::char_traits<char>, std::allocator<char> > (&layout, "aorder");
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:82:38: missed: statement clobbers memory: _68 = std::operator==<char, std::char_traits<char>, std::allocator<char> > (&layout, "both");
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:86:16: missed: statement clobbers memory: _135 = std::operator==<char, std::char_traits<char>, std::allocator<char> > (&layout, "zorder");
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:83:60: missed: not vectorized: statement can throw an exception: r_a = run_fdtd_aorder (N_62, steps_102, threads_422); [return slot optimization]
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:83:60: note: ***** Analysis failed with vector mode VOID
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:83:60: missed: splitting region at dominance boundary bb165
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:84:18: missed: not vectorized: statement can throw an exception: print_csv (&r_a);
+/usr/include/c++/14/bits/basic_string.h:809:19: missed: statement clobbers memory: std::__cxx11::basic_string<char>::_M_dispose (&r_a.layout);
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:86:16: missed: statement clobbers memory: _74 = std::operator==<char, std::char_traits<char>, std::allocator<char> > (&layout, "zorder");
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:86:38: missed: statement clobbers memory: _76 = std::operator==<char, std::char_traits<char>, std::allocator<char> > (&layout, "both");
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:86:28: note: ***** Analysis failed with vector mode VOID
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:86:28: missed: splitting region at dominance boundary bb163
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:86:28: note: ***** Analysis failed with vector mode VOID
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:86:28: missed: splitting region at control altering definition r_z = run_fdtd_zorder (N_62, steps_102, threads_422); [return slot optimization]
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:87:60: missed: not vectorized: statement can throw an exception: r_z = run_fdtd_zorder (N_62, steps_102, threads_422); [return slot optimization]
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:87:60: note: ***** Analysis failed with vector mode VOID
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:87:60: missed: splitting region at dominance boundary bb254
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:88:18: missed: not vectorized: statement can throw an exception: print_csv (&r_z);
+/usr/include/c++/14/bits/basic_string.h:809:19: missed: statement clobbers memory: std::__cxx11::basic_string<char>::_M_dispose (&r_z.layout);
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:27:5: note: ***** Analysis failed with vector mode VOID
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:27:5: missed: splitting region at dominance boundary bb187
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:27:5: note: ***** Analysis failed with vector mode VOID
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:27:5: missed: splitting region at dominance boundary bb166
+/usr/include/c++/14/bits/basic_string.h:809:19: missed: statement clobbers memory: std::__cxx11::basic_string<char>::_M_dispose (&r_z.layout);
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:27:5: missed: not vectorized: statement can throw an exception: resx 50
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:22:8: note: ***** Analysis failed with vector mode VOID
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:22:8: missed: splitting region at dominance boundary bb185
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:22:8: note: ***** Analysis failed with vector mode VOID
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:22:8: missed: splitting region at dominance boundary bb160
+/usr/include/c++/14/bits/basic_string.h:809:19: missed: statement clobbers memory: std::__cxx11::basic_string<char>::_M_dispose (&r_a.layout);
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:27:5: missed: not vectorized: statement can throw an exception: resx 46
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:22:8: note: ***** Analysis failed with vector mode VOID
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:22:8: missed: splitting region at dominance boundary bb119
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:22:8: note: ***** Analysis failed with vector mode VOID
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:22:8: missed: splitting region at control altering definition r_a = run_fdtd_aorder (N_308, steps_294, threads_110); [return slot optimization]
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:64:60: missed: not vectorized: statement can throw an exception: r_a = run_fdtd_aorder (N_308, steps_294, threads_110); [return slot optimization]
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:64:60: note: ***** Analysis failed with vector mode VOID
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:64:60: missed: splitting region at control altering definition r_z = run_fdtd_zorder (N_308, steps_294, threads_110); [return slot optimization]
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:65:60: missed: not vectorized: statement can throw an exception: r_z = run_fdtd_zorder (N_308, steps_294, threads_110); [return slot optimization]
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:65:60: note: ***** Analysis failed with vector mode VOID
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:65:60: missed: splitting region at control altering definition _107 = std::basic_ostream<char>::_M_insert<long unsigned int> (&cerr, N_308);
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:66:18: missed: not vectorized: statement can throw an exception: print_csv (&r_a);
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:67:18: missed: not vectorized: statement can throw an exception: print_csv (&r_z);
+/usr/include/c++/14/ostream:676:18: missed: not vectorized: statement can throw an exception: std::__ostream_insert<char, std::char_traits<char> > (&cerr, "[VERIFY] N=", 11);
+/usr/include/c++/14/ostream:179:25: missed: not vectorized: statement can throw an exception: _107 = std::basic_ostream<char>::_M_insert<long unsigned int> (&cerr, N_308);
+/usr/include/c++/14/ostream:179:25: note: ***** Analysis failed with vector mode V4DF
+/usr/include/c++/14/ostream:179:25: note: ***** Skipping vector mode V32QI, which would repeat the analysis for V4DF
+/usr/include/c++/14/ostream:179:25: missed: splitting region at dominance boundary bb129
+/usr/include/c++/14/ostream:179:25: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/14/ostream:179:25: missed: splitting region at control altering definition _89 = std::basic_ostream<char>::operator<< (_107, steps_294);
+/usr/include/c++/14/ostream:676:18: missed: not vectorized: statement can throw an exception: std::__ostream_insert<char, std::char_traits<char> > (_107, " steps=", 7);
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:70:66: missed: not vectorized: statement can throw an exception: _89 = std::basic_ostream<char>::operator<< (_107, steps_294);
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:70:66: note: ***** Analysis failed with vector mode VOID
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:70:66: missed: splitting region at control altering definition _91 = std::basic_ostream<char>::operator<< (_89, threads_110);
+/usr/include/c++/14/ostream:676:18: missed: not vectorized: statement can throw an exception: std::__ostream_insert<char, std::char_traits<char> > (_89, " threads=", 9);
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:71:22: missed: not vectorized: statement can throw an exception: _91 = std::basic_ostream<char>::operator<< (_89, threads_110);
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:71:22: note: ***** Analysis failed with vector mode VOID
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:71:22: missed: splitting region at control altering definition _103 = std::basic_ostream<char>::_M_insert<double> (_91, _31);
+/usr/include/c++/14/ostream:676:18: missed: not vectorized: statement can throw an exception: std::__ostream_insert<char, std::char_traits<char> > (_91, " | A-order energy=", 18);
+/usr/include/c++/14/ostream:232:25: missed: not vectorized: statement can throw an exception: _103 = std::basic_ostream<char>::_M_insert<double> (_91, _31);
+/usr/include/c++/14/ostream:232:25: note: ***** Analysis failed with vector mode V4DF
+/usr/include/c++/14/ostream:232:25: note: ***** Skipping vector mode V32QI, which would repeat the analysis for V4DF
+/usr/include/c++/14/ostream:232:25: missed: splitting region at dominance boundary bb141
+/usr/include/c++/14/ostream:232:25: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/14/ostream:232:25: missed: splitting region at control altering definition _61 = std::basic_ostream<char>::_M_insert<double> (_103, _32);
+/usr/include/c++/14/ostream:676:18: missed: not vectorized: statement can throw an exception: std::__ostream_insert<char, std::char_traits<char> > (_103, " | Z-order energy=", 18);
+/usr/include/c++/14/ostream:232:25: missed: not vectorized: statement can throw an exception: _61 = std::basic_ostream<char>::_M_insert<double> (_103, _32);
+/usr/include/c++/14/ostream:232:25: note: ***** Analysis failed with vector mode V4DF
+/usr/include/c++/14/ostream:232:25: note: ***** Skipping vector mode V32QI, which would repeat the analysis for V4DF
+/usr/include/c++/14/ostream:232:25: missed: splitting region at dominance boundary bb145
+/usr/include/c++/14/ostream:232:25: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/14/ostream:232:25: missed: splitting region at control altering definition _145 = std::basic_ostream<char>::_M_insert<double> (_61, rel_err_87);
+/usr/include/c++/14/ostream:676:18: missed: not vectorized: statement can throw an exception: std::__ostream_insert<char, std::char_traits<char> > (_61, " | rel_err=", 11);
+/usr/include/c++/14/ostream:232:25: missed: not vectorized: statement can throw an exception: _145 = std::basic_ostream<char>::_M_insert<double> (_61, rel_err_87);
+/usr/include/c++/14/ostream:232:25: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/14/ostream:232:25: missed: splitting region at dominance boundary bb149
+/usr/include/c++/14/ostream:232:25: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/14/ostream:232:25: missed: splitting region at dominance boundary bb169
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:73:50: missed: not vectorized: statement can throw an exception: std::operator<< <std::char_traits<char> > (_145, "\n");
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:78:22: missed: not vectorized: statement can throw an exception: std::operator<< <std::char_traits<char> > (&cerr, "[VERIFY] PASSED!\n");
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:75:26: missed: not vectorized: statement can throw an exception: std::operator<< <std::char_traits<char> > (&cerr, "[VERIFY] FAILED! Relative error exceeds 1e-5.\n");
+/usr/include/c++/14/bits/basic_string.h:809:19: missed: statement clobbers memory: std::__cxx11::basic_string<char>::_M_dispose (&r_z.layout);
+/usr/include/c++/14/bits/basic_string.h:809:19: missed: statement clobbers memory: std::__cxx11::basic_string<char>::_M_dispose (&r_a.layout);
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:27:5: note: ***** Analysis failed with vector mode VOID
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:27:5: missed: splitting region at dominance boundary bb153
+/usr/include/c++/14/bits/basic_string.h:809:19: missed: statement clobbers memory: std::__cxx11::basic_string<char>::_M_dispose (&layout);
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:27:5: note: ***** Analysis failed with vector mode VOID
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:27:5: missed: splitting region at dominance boundary bb150
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:27:5: note: ***** Analysis failed with vector mode VOID
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:27:5: missed: splitting region at dominance boundary bb136
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:27:5: note: ***** Analysis failed with vector mode VOID
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:27:5: missed: splitting region at dominance boundary bb132
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:27:5: note: ***** Analysis failed with vector mode VOID
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:27:5: missed: splitting region at dominance boundary bb124
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:27:5: note: ***** Analysis failed with vector mode VOID
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:27:5: missed: splitting region at dominance boundary bb179
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:27:5: note: ***** Analysis failed with vector mode VOID
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:27:5: missed: splitting region at dominance boundary bb180
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:27:5: note: ***** Analysis failed with vector mode VOID
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:27:5: missed: splitting region at dominance boundary bb182
+/usr/include/c++/14/bits/basic_string.h:809:19: missed: statement clobbers memory: std::__cxx11::basic_string<char>::_M_dispose (&r_z.layout);
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:27:5: missed: not vectorized: statement can throw an exception: resx 41
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:22:8: note: ***** Analysis failed with vector mode VOID
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:22:8: missed: splitting region at dominance boundary bb183
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:22:8: note: ***** Analysis failed with vector mode VOID
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:22:8: missed: splitting region at dominance boundary bb120
+/usr/include/c++/14/bits/basic_string.h:809:19: missed: statement clobbers memory: std::__cxx11::basic_string<char>::_M_dispose (&r_a.layout);
+/pscratch/sd/r/rmohanty/test-radar/src/main.cpp:27:5: missed: not vectorized: statement can throw an exception: resx 40
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:22:8: note: ***** Analysis failed with vector mode VOID
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:22:8: missed: splitting region at dominance boundary bb117
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:22:8: note: ***** Analysis failed with vector mode VOID
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:22:8: missed: splitting region at dominance boundary bb47
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:22:8: note: ***** Analysis failed with vector mode VOID
+/pscratch/sd/r/rmohanty/test-radar/src/fdtd_solver.hpp:22:8: missed: splitting region at dominance boundary bb4
+/usr/include/c++/14/bits/basic_string.h:272:29: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/14/bits/basic_string.h:272:29: missed: splitting region at dominance boundary bb190
+/usr/include/c++/14/bits/basic_string.h:651:28: missed: not vectorized: statement can throw an exception: std::__throw_logic_error ("basic_string: construction from null is not valid");
+/usr/include/c++/14/bits/basic_string.h:651:28: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/14/bits/basic_string.h:809:19: missed: statement clobbers memory: std::__cxx11::basic_string<char>::_M_dispose (&layout);
+/usr/include/c++/14/bits/basic_string.h:809:23: note: ***** Analysis failed with vector mode VOID
+[100%] Linking CXX executable fdtd_bench
+[100%] Built target fdtd_bench
